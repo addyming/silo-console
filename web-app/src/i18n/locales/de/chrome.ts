@@ -141,11 +141,11 @@ const messages: Dictionary = {
   "Erasure coding, encryption, and replication power data lakes, AI/ML, and fast backup & recovery.":
     "Erasure Coding, Verschlüsselung und Replikation unterstützen Data Lakes, KI/ML sowie schnelle Sicherung und Wiederherstellung.",
   "MinIO® is a registered trademark of {minioInc}; SILO incorporates {minioSource}.":
-    "MinIO® ist eine eingetragene Marke von {minioInc}; SILO beinhaltet {minioSource}.",
+    "MinIO® ist eine eingetragene Marke von {minioInc}; IBASE SILO beinhaltet {minioSource}.",
   "MinIO source code": "MinIO-Quellcode",
   "SILO is maintained by {pgsty}, without MinIO affiliation, endorsement, or sponsorship.":
-    "SILO wird von {pgsty} gepflegt, ohne Verbindung zu MinIO und ohne dessen Unterstützung oder Sponsoring.",
-  "SILO website": "SILO-Website",
+    "IBASE SILO wird von {pgsty} gepflegt, ohne Verbindung zu MinIO und ohne dessen Unterstützung oder Sponsoring.",
+  "SILO website": "IBASE SILO-Website",
   "Object Storage Console": "Objektspeicher-Konsole",
   "Use Credentials": "Zugangsdaten verwenden",
   "Use STS": "STS verwenden",
@@ -210,15 +210,15 @@ const messages: Dictionary = {
   Navigation: "Navigation",
   Video: "Video",
   Blog: "Blog",
-  "SILO Blog": "SILO-Blog",
+  "SILO Blog": "IBASE SILO-Blog",
   "Read SILO release notes, security advisories, and project updates.":
-    "Lesen Sie SILO-Versionshinweise, Sicherheitshinweise und Projekt-Updates.",
-  "Read this update on the SILO Blog.": "Lesen Sie dieses Update im SILO Blog.",
+    "Lesen Sie IBASE SILO-Versionshinweise, Sicherheitshinweise und Projekt-Updates.",
+  "Read this update on the SILO Blog.": "Lesen Sie dieses Update im IBASE SILO-Blog.",
   "SILO does not yet maintain a native video catalog. These links open upstream MinIO compatibility material.":
-    "SILO unterhält noch keinen nativen Videokatalog. Diese Links öffnen Upstream-MinIO-Kompatibilitätsmaterial.",
-  "Visit SILO Documentation": "SILO-Dokumentation öffnen",
+    "IBASE SILO unterhält noch keinen nativen Videokatalog. Diese Links öffnen Upstream-MinIO-Kompatibilitätsmaterial.",
+  "Visit SILO Documentation": "IBASE SILO-Dokumentation öffnen",
   "Visit MinIO Videos (upstream)": "MinIO-Videos öffnen (Upstream)",
-  "Visit SILO Blog": "SILO-Blog öffnen",
+  "Visit SILO Blog": "IBASE SILO-Blog öffnen",
   "Learn more": "Mehr erfahren",
   "Set by environment variable": "Wird durch Umgebungsvariable festgelegt",
   "Explore upstream videos about object storage, replication, and administration.":

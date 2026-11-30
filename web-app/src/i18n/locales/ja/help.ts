@@ -6,13 +6,13 @@ import type { Dictionary } from "../../catalog";
 
 const messages: Dictionary = {
   "### Users\n\nA SILO user consists of a unique access key (username) and corresponding secret key (password). Clients must authenticate their identity by specifying both a valid access key (username) and the corresponding secret key (password) of an existing SILO user.\n\nGroups provide a simplified method for managing shared permissions among users with common access patterns and workloads.\n\nUsers inherit access permissions to data and resources through the groups they belong to.\n\nSILO uses Policy-Based Access Control (PBAC) to define the authorized actions and resources to which an authenticated user has access. Each policy describes one or more actions and conditions that outline the permissions of a user or group of users.\n\nEach user can access only those resources and operations which are explicitly granted by the built-in role. SILO denies access to any other resource or action by default.":
-    "### ユーザー\n\nSILO ユーザーは、一意のアクセス キー (ユーザー名) と、対応する秘密キー (パスワード) で構成されます。クライアントは、既存の SILO ユーザーの有効なアクセス キー (ユーザー名) と対応する秘密キー (パスワード) の両方を指定して、アイデンティティを認証する必要があります。\n\nグループは、共通のアクセス パターンとワークロードを持つユーザー間の共有アクセス許可を管理するための簡略化された方法を提供します。\n\nユーザーは、所属するグループを通じてデータとリソースへのアクセス権限を継承します。\n\nSILO は、ポリシーベースのアクセス制御 (PBAC) を使用して、認証されたユーザーがアクセスできる許可されたアクションとリソースを定義します。各ポリシーには、ユーザーまたはユーザーのグループの権限の概要を示す 1 つ以上のアクションと条件が記述されています。\n\n各ユーザーは、組み込みロールによって明示的に付与されたリソースと操作のみにアクセスできます。 SILO は、デフォルトで他のリソースまたはアクションへのアクセスを拒否します。",
+    "### ユーザー\n\nIBASE SILO ユーザーは、一意のアクセス キー (ユーザー名) と、対応する秘密キー (パスワード) で構成されます。クライアントは、既存の IBASE SILO ユーザーの有効なアクセス キー (ユーザー名) と対応する秘密キー (パスワード) の両方を指定して、アイデンティティを認証する必要があります。\n\nグループは、共通のアクセス パターンとワークロードを持つユーザー間の共有アクセス許可を管理するための簡略化された方法を提供します。\n\nユーザーは、所属するグループを通じてデータとリソースへのアクセス権限を継承します。\n\nIBASE SILO は、ポリシーベースのアクセス制御 (PBAC) を使用して、認証されたユーザーがアクセスできる許可されたアクションとリソースを定義します。各ポリシーには、ユーザーまたはユーザーのグループの権限の概要を示す 1 つ以上のアクションと条件が記述されています。\n\n各ユーザーは、組み込みロールによって明示的に付与されたリソースと操作のみにアクセスできます。 IBASE SILO は、デフォルトで他のリソースまたはアクションへのアクセスを拒否します。",
   "### IAM policies\n\nSILO uses Policy-Based Access Control (PBAC) to define the authorized actions and resources to which an authenticated user has access. Each policy describes one or more actions and conditions that outline the permissions of a user or group of users.\n\nSILO PBAC is built for compatibility with AWS IAM policy syntax, structure, and behavior. The SILO documentation makes a best-effort to cover IAM-specific behavior and functionality. Consider deferring to the IAM documentation for more complete documentation on AWS IAM-specific topics.":
-    "### IAM ポリシー\n\nSILO は、ポリシーベースのアクセス制御 (PBAC) を使用して、認証されたユーザーがアクセスできる許可されたアクションとリソースを定義します。各ポリシーには、ユーザーまたはユーザーのグループの権限の概要を示す 1 つ以上のアクションと条件が記述されています。\n\nSILO PBAC は、AWS IAM ポリシーの構文、構造、動作との互換性を考慮して構築されています。SILO ドキュメントでは、IAM 固有の動作と機能を可能な限りカバーしています。AWS IAM 固有のトピックに関するより完全なドキュメントについては、AWS IAM の公式ドキュメントをご参照ください。",
+    "### IAM ポリシー\n\nIBASE SILO は、ポリシーベースのアクセス制御 (PBAC) を使用して、認証されたユーザーがアクセスできる許可されたアクションとリソースを定義します。各ポリシーには、ユーザーまたはユーザーのグループの権限の概要を示す 1 つ以上のアクションと条件が記述されています。\n\nIBASE SILO PBAC は、AWS IAM ポリシーの構文、構造、動作との互換性を考慮して構築されています。IBASE SILO ドキュメントでは、IAM 固有の動作と機能を可能な限りカバーしています。AWS IAM 固有のトピックに関するより完全なドキュメントについては、AWS IAM の公式ドキュメントをご参照ください。",
   "### Access keys\n\nSILO access keys are child identities of an authenticated SILO user, including externally managed identities. Each access key inherits its privileges based on the policies attached to it’s parent user or those groups in which the parent user has membership. Access Keys also support an optional inline policy which further restricts access to a subset of actions and resources available to the parent user.":
-    "### アクセスキー\n\nSILO アクセス キーは、認証された SILO ユーザーの子 ID であり、外部で管理されている ID も含まれます。各アクセス キーは、その親ユーザー、または親ユーザーがメンバーシップを持っているグループにアタッチされているポリシーに基づいて権限を継承します。アクセス キーは、親ユーザーが利用できるアクションとリソースのサブセットへのアクセスをさらに制限するオプションのインライン ポリシーもサポートしています。",
+    "### アクセスキー\n\nIBASE SILO アクセス キーは、認証された IBASE SILO ユーザーの子 ID であり、外部で管理されている ID も含まれます。各アクセス キーは、その親ユーザー、または親ユーザーがメンバーシップを持っているグループにアタッチされているポリシーに基づいて権限を継承します。アクセス キーは、親ユーザーが利用できるアクションとリソースのサブセットへのアクセスをさらに制限するオプションのインライン ポリシーもサポートしています。",
   "### Event destinations\n\nSILO bucket notifications allow administrators to send notifications to supported external services on certain object or bucket events. SILO supports bucket and object-level S3 events similar to the Amazon S3 Event Notifications.":
-    "### イベント送信先\n\nSILO バケット通知を使用すると、管理者は特定のオブジェクトまたはバケットイベントに関して、サポートされている外部サービスに通知を送信できます。SILO は、Amazon S3 イベント通知と同様のバケットおよびオブジェクトレベルの S3 イベントをサポートします。",
+    "### イベント送信先\n\nIBASE SILO バケット通知を使用すると、管理者は特定のオブジェクトまたはバケットイベントに関して、サポートされている外部サービスに通知を送信できます。IBASE SILO は、Amazon S3 イベント通知と同様のバケットおよびオブジェクトレベルの S3 イベントをサポートします。",
   "### Inspect examples\n\nDownload object metadata or constituent parts from the drives as a ZIP archive. Enable **Encrypt** to protect the downloaded archive; save the decryption key when it is shown.\n\n- **Object metadata:** Volume/Bucket `test-bucket`, Path `test*/xl.meta`.\n- **Object parts:** Volume/Bucket `test-bucket`, Path `test*/*/part.*`.\n- **Recursive prefix:** Volume/Bucket `test-bucket`, Path `test/**`.\n\n**Caution:** Recursive inspection can be expensive. Limit the bucket and path before starting; use recursive patterns only when necessary.":
     "### 検査の例\n\nオブジェクトのメタデータまたは構成パーツをドライブから ZIP アーカイブとしてダウンロードします。ダウンロードしたアーカイブを保護するには、**暗号化** を有効にします。復号キーが表示されたら保存してください。\n\n- **オブジェクトメタデータ:** ボリューム/バケット `test-bucket`、パス `test*/xl.meta`。\n- **オブジェクトパーツ:** ボリューム/バケット `test-bucket`、パス `test*/*/part.*`。\n- **再帰プレフィックス:** ボリューム/バケット `test-bucket`、パス `test/**`。\n\n**注意:** 再帰的な検査は高負荷になる場合があります。開始前にバケットとパスを制限し、再帰パターンは必要な場合にのみ使用してください。",
   Troubleshooting: "トラブルシューティング",
@@ -20,13 +20,13 @@ const messages: Dictionary = {
     "さらにサポートが必要ですか?  追加のトラブルシューティング オプションを確認してください",
   "Identity and Access Management": "ID とアクセス管理",
   "SILO uses Policy-Based Access Control (PBAC) to define the authorized actions and resources to which an authenticated user has access.":
-    "SILO は、ポリシーベースのアクセス制御 (PBAC) を使用して、認証されたユーザーがアクセスできる許可されたアクションとリソースを定義します。",
+    "IBASE SILO は、ポリシーベースのアクセス制御 (PBAC) を使用して、認証されたユーザーがアクセスできる許可されたアクションとリソースを定義します。",
   "Policy based access control": "ポリシーベースのアクセス制御",
   "Learn how Policy-Based Access Control (PBAC)  is used to define the authorized actions and resources  to which an authenticated user has access":
     "ポリシーベースのアクセス制御 (PBAC) を使用して、認証されたユーザーがアクセスできる許可されたアクションとリソースを定義する方法を学習します。",
   "OpenID Connect Access Management": "OpenID Connect アクセス管理",
   "Learn more about connecting SILO to OpenID for access management.":
-    "アクセス管理のために SILO を OpenID に接続する方法について詳しく説明します。",
+    "アクセス管理のために IBASE SILO を OpenID に接続する方法について詳しく説明します。",
   "MinIO Identity and Access Management: Part 1 - Overview And Modification of Built In Policies":
     "MinIO ID とアクセス管理: パート 1 - 組み込みポリシーの概要と変更",
   "This video introduces MinIO IAM policies, including an overview of the built-in policies, and how to create and remove a policy.":
@@ -47,10 +47,10 @@ const messages: Dictionary = {
     "# バケット \n バケットはファイルシステム内のフォルダーまたはディレクトリに似ており、各バケットには任意の数のオブジェクトを保持できます。",
   "Bucket Versioning": "バケットのバージョン管理",
   "SILO supports keeping multiple “versions” of an object in a single bucket. SILO versioning protects from unintended overwrites and deletions while providing support for “undoing” a write operation.":
-    "SILO は、オブジェクトの複数の「バージョン」を単一のバケットに保持することをサポートします。 SILO バージョン管理は、書き込み操作の「元に戻す」サポートを提供しながら、意図しない上書きや削除から保護します。",
+    "IBASE SILO は、オブジェクトの複数の「バージョン」を単一のバケットに保持することをサポートします。 IBASE SILO バージョン管理は、書き込み操作の「元に戻す」サポートを提供しながら、意図しない上書きや削除から保護します。",
   Buckets: "バケット",
   "Learn about using Console to create and manage Buckets with SILO":
-    "SILO でコンソールを使用してバケットを作成および管理する方法について学びます",
+    "IBASE SILO でコンソールを使用してバケットを作成および管理する方法について学びます",
   "Creating Buckets and Users through the MinIO Console":
     "MinIO コンソールを使用したバケットとユーザーの作成",
   "Learn how to manage your storage buckets and objects with a hands-on introduction to the MinIO Console and SDKs.":
@@ -79,31 +79,31 @@ const messages: Dictionary = {
     "このビデオでは、バージョン管理とライフサイクル管理に焦点を当てます。",
   "Policy Document Structure": "ポリシー文書の構造",
   "SILO policy documents use the same schema as AWS IAM Policy documents. See policy templates and allowed S3 Policy actions and condition keys in our docs.":
-    "SILO ポリシー文書は、AWS IAM ポリシー文書と同じスキーマを使用します。ポリシー テンプレートと、許可されている S3 ポリシー アクションと条件キーについては、ドキュメントを参照してください。",
+    "IBASE SILO ポリシー文書は、AWS IAM ポリシー文書と同じスキーマを使用します。ポリシー テンプレートと、許可されている S3 ポリシー アクションと条件キーについては、ドキュメントを参照してください。",
   "Access Keys": "アクセスキー",
   "Access Keys support providing applications authentication credentials which inherit permissions from the “parent” user.":
     "アクセス キーは、「親」ユーザーから権限を継承するアプリケーション認証資格情報の提供をサポートします。",
   "Policy Variables": "ポリシー変数",
   "SILO supports using policy variables for automatically substituting context from the authenticated user and/or the operation into the user’s assigned policy or policies.":
-    "SILO は、認証されたユーザーおよび/または操作からのコンテキストを、ユーザーに割り当てられたポリシーに自動的に置き換えるためのポリシー変数の使用をサポートします。",
+    "IBASE SILO は、認証されたユーザーおよび/または操作からのコンテキストを、ユーザーに割り当てられたポリシーに自動的に置き換えるためのポリシー変数の使用をサポートします。",
   "Admin Policy Action Keys": "管理ポリシーのアクション キー",
   "See actions supported in defining policies for SILO admin operations. These actions are only valid for SILO deployments and are not intended for use with other S3-compatible services.":
-    "SILO 管理操作のポリシーの定義でサポートされているアクションを参照してください。これらのアクションは、SILO 展開でのみ有効であり、他の S3 互換サービスでの使用を目的としていません。",
+    "IBASE SILO 管理操作のポリシーの定義でサポートされているアクションを参照してください。これらのアクションは、IBASE SILO 展開でのみ有効であり、他の S3 互換サービスでの使用を目的としていません。",
   "Admin Policy Condition Keys": "管理ポリシーの条件キー",
   "See which conditions SILO supports for use with defining policies for admin actions.":
-    "管理アクションのポリシーを定義する際に、SILO がサポートする条件を確認してください。",
+    "管理アクションのポリシーを定義する際に、IBASE SILO がサポートする条件を確認してください。",
   "Supported S3 Policy Condition Keys": "サポートされるS3 ポリシー条件キー",
   "SILO policy documents support IAM conditional statements.":
-    "SILO ポリシー文書は IAM 条件ステートメントをサポートします。",
+    "IBASE SILO ポリシー文書は IAM 条件ステートメントをサポートします。",
   "Supported S3 Policy Actions": "サポートされている S3 ポリシー アクション",
   "SILO policy documents support a subset of IAM S3 Action keys.":
-    "SILO ポリシー文書は、IAM S3 アクション キーのサブセットをサポートします。",
+    "IBASE SILO ポリシー文書は、IAM S3 アクション キーのサブセットをサポートします。",
   "MinIO Identity and Access Management: Part 2 - Using IDP to Manage Users And Groups":
     "MinIO ID とアクセス管理: パート 2 - IDP を使用してユーザーとグループを管理する",
   "This video discusses Users and Groups, and how policies can be applied to them to enable specific permissions.":
     "このビデオでは、ユーザーとグループ、およびそれらにポリシーを適用して特定の権限を有効にする方法について説明します。",
   "SILO versioning protects from unintended overwrites and deletions while providing support for “undoing” a write operation.":
-    "SILO バージョニングは、書き込み操作の「取り消し」をサポートしながら、意図しない上書きや削除から保護します。",
+    "IBASE SILO バージョニングは、書き込み操作の「取り消し」をサポートしながら、意図しない上書きや削除から保護します。",
   "Lifecycle Management II - Versioning and Lifecycle Management":
     "ライフサイクル管理 II - バージョン管理とライフサイクル管理",
   "Creating a New Bucket in a Specific Region":
@@ -112,7 +112,7 @@ const messages: Dictionary = {
     "指定したリージョンにバケットを作成できます",
   "What are Settings and Configurations?": "設定と構成とは何ですか?",
   "These configuration settings define runtime  behavior of the SILO server process,  comparable to the mc admin config command":
-    "これらの設定は、mc admin config コマンドと同様に、SILO サーバープロセスの実行時の動作を定義します。",
+    "これらの設定は、mc admin config コマンドと同様に、IBASE SILO サーバープロセスの実行時の動作を定義します。",
   "MinIO Feature Overview: Active-Active Replication":
     "MinIO 機能の概要: アクティブ/アクティブ レプリケーション",
   "Learn about MinIO's object replication capabilities and how MinIO provides resilience to common storage disruption scenarios.":
@@ -120,12 +120,12 @@ const messages: Dictionary = {
   "How is failed replication handled?":
     "失敗したレプリケーションはどのように処理されますか?",
   "SILO queues failed replication operations and retries those operations until replication succeeds.":
-    "SILO は、失敗したレプリケーション操作をキューに入れ、レプリケーションが成功するまでそれらの操作を再試行します。",
+    "IBASE SILO は、失敗したレプリケーション操作をキューに入れ、レプリケーションが成功するまでそれらの操作を再試行します。",
   "What are Replication Workers?": "レプリケーション ワーカーとは何ですか?",
   "SILO uses a replication queuing system with multiple concurrent replication workers operating on that queue.":
-    "SILO は、複数の同時レプリケーション ワーカーがキュー上で動作するレプリケーション キュー システムを使用します。",
+    "IBASE SILO は、複数の同時レプリケーション ワーカーがキュー上で動作するレプリケーション キュー システムを使用します。",
   "These configuration settings define runtime behavior of the SILO server process,  comparable to the mc admin config command":
-    "これらの設定は、mc admin config コマンドと同様に、SILO サーバープロセスの実行時の動作を定義します。",
+    "これらの設定は、mc admin config コマンドと同様に、IBASE SILO サーバープロセスの実行時の動作を定義します。",
   "Where can I see current Heal status?":
     "現在の修復ステータスはどこで確認できますか？",
   "Check under Monitoring/Drives on the left hand  menu to see Drive and Bucket Healing status":
@@ -133,27 +133,27 @@ const messages: Dictionary = {
   "How is Erasure Coding used to Protect Data?":
     "イレイジャーコーディングはデータを保護するためにどのように使用されますか?",
   "SILO erasure coding is a data redundancy and  availability feature that allows SILO deployments to  automatically reconstruct objects on-the-fly despite  the loss of multiple drives or nodes in the cluster.":
-    "SILO イレージャーコーディングは、クラスター内の複数のドライブまたはノードが失われた場合でも、SILO 導入環境でオブジェクトをオンザフライで自動的に再構築できるようにするデータ冗長性および可用性機能です。",
+    "IBASE SILO イレージャーコーディングは、クラスター内の複数のドライブまたはノードが失われた場合でも、IBASE SILO 導入環境でオブジェクトをオンザフライで自動的に再構築できるようにするデータ冗長性および可用性機能です。",
   "Recover After Hardware failure": "ハードウェア障害後の回復",
   "Depending on the deployment topology and  selected erasure code parity, SILO can tolerate loss  of up to half the drives or nodes in the deployment  while maintaining read access to objects.":
-    "展開トポロジと選択した消去コード パリティに応じて、SILO は、オブジェクトへの読み取りアクセスを維持しながら、展開内の最大半分のドライブまたはノードの損失を許容できます。",
+    "展開トポロジと選択した消去コード パリティに応じて、IBASE SILO は、オブジェクトへの読み取りアクセスを維持しながら、展開内の最大半分のドライブまたはノードの損失を許容できます。",
   "Site Failure Recovery": "サイト障害の回復",
   "SILO can make the loss of an entire site, while  significant, a relatively minor incident. Site recovery depends on the replication option you use for the site.":
-    "サイト全体の喪失は重大な事象ですが、SILO では影響を最小限に抑えることができます。サイトの復旧方法は、使用しているレプリケーション構成によって異なります。",
+    "サイト全体の喪失は重大な事象ですが、IBASE SILO では影響を最小限に抑えることができます。サイトの復旧方法は、使用しているレプリケーション構成によって異なります。",
   "Node Failure Recovery": "ノード障害の回復",
   "If a SILO node suffers complete hardware failure, the node begins healing operations once it rejoins the  deployment.":
-    "SILO ノードに完全なハードウェア障害が発生した場合、ノードはデプロイメントに再参加すると修復操作を開始します。",
-  "What is SILO Healing?": "SILO の修復（ヒーリング）とは？",
+    "IBASE SILO ノードに完全なハードウェア障害が発生した場合、ノードはデプロイメントに再参加すると修復操作を開始します。",
+  "What is SILO Healing?": "IBASE SILO の修復（ヒーリング）とは？",
   "Healing is SILO’s ability to restore data after some event causes data loss. Data loss can come from bit rot, drive loss, or node loss.":
-    "ヒーリングとは、何らかのイベントによりデータ損失が発生した後にデータを復元する SILO の機能です。データ損失は、ビットの破損、ドライブの損失、またはノードの損失によって発生する可能性があります。",
-  "Understand SILO Healing Using mc": "mc を使用した SILO の修復を理解する",
+    "ヒーリングとは、何らかのイベントによりデータ損失が発生した後にデータを復元する IBASE SILO の機能です。データ損失は、ビットの破損、ドライブの損失、またはノードの損失によって発生する可能性があります。",
+  "Understand SILO Healing Using mc": "mc を使用した IBASE SILO の修復を理解する",
   "The mc admin heal command scans for objects that are damaged or corrupted and heals those objects.":
     "mc admin heal コマンドは、破損したオブジェクトをスキャンして修復します。",
   "What is Bit Rot?": "ビットロットとは何ですか?",
   "Bit rot is data corruption that occurs without the user’s knowledge. SILO combats bit rot with hashing and erasure coding.":
-    "ビットロット（データ劣化）とは、ユーザーが気づかないうちに発生するデータ破損です。SILO はハッシュとイレイジャーコーディングでビットロットに対処します。",
+    "ビットロット（データ劣化）とは、ユーザーが気づかないうちに発生するデータ破損です。IBASE SILO はハッシュとイレイジャーコーディングでビットロットに対処します。",
   "These configuration settings define runtime behavior of the SILO server process, comparable to the mc admin config command":
-    "これらの設定は、mc admin config コマンドと同様に、SILO サーバープロセスの実行時の動作を定義します。",
+    "これらの設定は、mc admin config コマンドと同様に、IBASE SILO サーバープロセスの実行時の動作を定義します。",
   "Overview of MinIO Erasure Coding": "MinIO イレイジャーコーディングの概要",
   "Through this MinIO video you will learn about MinIO erasure coding, including erasure sets, erasure parity, and stripe size. You will also learn about how the Reed-Solomon algorithm can be optimized for storage efficiency (yielding cost savings) or data lost protection (number of servers and drives that can fail). The video also walks through the MinIO Erasure Code calculator, considerations for cluster design and the command line syntax needed to establish an erasure code deployment. ":
     "この MinIO ビデオを通じて、消去セット、消去パリティ、ストライプ サイズなど、MinIO 消去コーディングについて学びます。また、ストレージ効率 (コスト削減の実現) やデータ損失保護 (障害が発生する可能性のあるサーバーとドライブの数) を実現するためにリードソロモン アルゴリズムを最適化する方法についても学びます。このビデオでは、MinIO イレイジャー コード計算ツール、クラスター設計の考慮事項、イレイジャー コードの展開を確立するために必要なコマンド ライン構文についても説明します。",
@@ -162,11 +162,11 @@ const messages: Dictionary = {
     "スキャナーがライフサイクル ルールに基づいてオブジェクトの移行と有効期限をチェックする方法の詳細をご覧ください",
   "What is the Scanner?": "スキャナーとは何ですか?",
   "One of several low-priority processes SILO runs to check lifecycle management rules, bucket or site replication status, as well as object bit rot and healing":
-    "ライフサイクル管理ルール、バケットやサイトのレプリケーション状態、およびオブジェクトのビットロットと修復をチェックするために SILO が実行する低優先度プロセスの 1 つです。",
+    "ライフサイクル管理ルール、バケットやサイトのレプリケーション状態、およびオブジェクトのビットロットと修復をチェックするために IBASE SILO が実行する低優先度プロセスの 1 つです。",
   "Lifecycle Management Object Scanner Considerations":
     "ライフサイクル管理オブジェクト スキャナーの考慮事項",
   "SILO uses a scanner process to check objects against all configured lifecycle management rules. High IO workloads or limited system resources may delay application of lifecycle management rules":
-    "SILO は、スキャナ プロセスを使用して、設定されているすべてのライフサイクル管理ルールに対してオブジェクトをチェックします。高い IO ワークロードまたは限られたシステム リソースにより、ライフサイクル管理ルールの適用が遅れる可能性があります",
+    "IBASE SILO は、スキャナ プロセスを使用して、設定されているすべてのライフサイクル管理ルールに対してオブジェクトをチェックします。高い IO ワークロードまたは限られたシステム リソースにより、ライフサイクル管理ルールの適用が遅れる可能性があります",
   "Lifecycle Management Lab": "ライフサイクル管理ラボ",
   "Use the MinIO client to demonstrate expiration rules, the scanner, and transitioning objects to remote tiers.":
     "MinIO クライアントを使用して、有効期限ルール、スキャナー、およびリモート層へのオブジェクトの移行を示します。",
@@ -176,13 +176,13 @@ const messages: Dictionary = {
   "What is the logger_webhook Environment Variable?":
     "logger_webhook 環境変数とは何ですか?",
   "The top-level configuration key for defining an  HTTP webhook target for publishing SILO logs.":
-    "SILO ログを公開するための HTTP Webhook ターゲットを定義するための最上位の構成キー。",
+    "IBASE SILO ログを公開するための HTTP Webhook ターゲットを定義するための最上位の構成キー。",
   "Publish Server Logs to HTTP Webhook": "サーバーログを HTTP Webhook に公開",
   "You can configure a new HTTP webhook endpoint  to which SILO publishes SILO server logs using  either environment variables or by setting  runtime configuration settings.":
-    "環境変数またはランタイム構成設定を使用して、SILO が SILO サーバー ログを公開する新しい HTTP Webhook エンドポイントを構成できます。",
+    "環境変数またはランタイム構成設定を使用して、IBASE SILO が IBASE SILO サーバー ログを公開する新しい HTTP Webhook エンドポイントを構成できます。",
   "Monitoring Logs": "監視ログ",
   "SILO supports publishing server logs  and audit logs to an HTTP webhook.":
-    "SILO は、HTTP Webhook へのサーバー ログと監査ログの公開をサポートします。",
+    "IBASE SILO は、HTTP Webhook へのサーバー ログと監査ログの公開をサポートします。",
   "Monitoring with Prometheus": "Prometheusによるモニタリング",
   "Learn about the monitoring features available  in your MinIO Console and how to export to  Prometheus and get information back so you can  view it in detail.":
     "MinIO コンソールで利用できる監視機能と、Prometheus にエクスポートして情報を取得して詳細を表示する方法について学びます。",
@@ -191,14 +191,14 @@ const messages: Dictionary = {
     "Prometheus をセットアップし、MinIO クラスターに接続し直す方法を学び、MinIO クラスター内で何が起こっているかの詳細な履歴をいつでも取得できるようにします。",
   "Publish Audit Logs to an HTTP webhook": "監査ログを HTTP Webhook に公開する",
   "You can configure a new HTTP webhook endpoint  to which SILO publishes audit logs using either  environment variables or by setting runtime  configuration settings":
-    "環境変数またはランタイム構成設定を使用して、SILO が監査ログを公開する新しい HTTP Webhook エンドポイントを構成できます",
+    "環境変数またはランタイム構成設定を使用して、IBASE SILO が監査ログを公開する新しい HTTP Webhook エンドポイントを構成できます",
   "Publish Audit Logs to an External Service":
     "監査ログを外部サービスに公開する",
   "Audit logs are granular descriptions of each operation  on the SILO deployment supporting security  standards and regulations which require  detailed tracking of operations.":
-    "監査ログは、操作の詳細な追跡を必要とするセキュリティ標準と規制をサポートする、SILO 導入環境での各操作の詳細な説明です。",
+    "監査ログは、操作の詳細な追跡を必要とするセキュリティ標準と規制をサポートする、IBASE SILO 導入環境での各操作の詳細な説明です。",
   "Publish Events to Kafka": "Kafka にイベントを公開",
   "SILO supports publishing bucket notification events to a Kafka service endpoint.":
-    "SILO は、Kafka サービス エンドポイントへのバケット通知イベントの発行をサポートします。",
+    "IBASE SILO は、Kafka サービス エンドポイントへのバケット通知イベントの発行をサポートします。",
   "Kafka Service for Bucket Notifications": "Kafka バケット通知サービス",
   "Learn about environment variables for configuring a Kafka service as a target for Bucket Nofitications.":
     "Kafka サービスをバケット通知のターゲットとして構成するための環境変数について学習します。",
@@ -206,38 +206,38 @@ const messages: Dictionary = {
   "Supported Bucket Notification Targets":
     "サポートされるバケット通知ターゲット",
   "Learn which notification targets are supported by SILO.":
-    "SILO でサポートされている通知ターゲットを確認します。",
+    "IBASE SILO でサポートされている通知ターゲットを確認します。",
   "Bucket Notifications": "バケット通知",
   "SILO bucket notifications allow administrators to send notifications to supported external services on certain object or bucket events.":
-    "SILO バケット通知を使用すると、管理者は特定のオブジェクトまたはバケット イベントに関してサポートされている外部サービスに通知を送信できます。",
+    "IBASE SILO バケット通知を使用すると、管理者は特定のオブジェクトまたはバケット イベントに関してサポートされている外部サービスに通知を送信できます。",
   "Need more help? Check out additional Troubleshooting options":
     "さらにサポートが必要ですか?追加のトラブルシューティング オプションを確認してください",
   "Site Replication Prerequisite": "サイトレプリケーションの前提条件",
   "Check that your setup meets the requirements to deploy Site Replication":
     "セットアップがサイト レプリケーションを展開するための要件を満たしていることを確認してください",
   "Site replication configures multiple independent SILO deployments as a cluster of replicas called peer sites.":
-    "サイト レプリケーションは、複数の独立した SILO 展開をピア サイトと呼ばれるレプリカのクラスターとして構成します。",
+    "サイト レプリケーションは、複数の独立した IBASE SILO 展開をピア サイトと呼ばれるレプリカのクラスターとして構成します。",
   "Site Replication Overview": "サイト複製の概要",
   "See what changes are and are NOT replicated between peer sites":
     "ピアサイト間で複製される変更と複製されない変更を確認します",
   "Site Replication Tutorial": "サイト複製のチュートリアル",
   "Learn how to set up site replication using Console and the SILO client (mc)":
-    "コンソールと SILO クライアント (mc) を使用してサイトのレプリケーションを設定する方法を学習します。",
-  "Transition from SILO to Azure": "SILO から Azure への移行",
+    "コンソールと IBASE SILO クライアント (mc) を使用してサイトのレプリケーションを設定する方法を学習します。",
+  "Transition from SILO to Azure": "IBASE SILO から Azure への移行",
   "See the procedure to create a new object lifecycle management rule that transition objects from a SILO bucket to a remote storage tier on the Azure storage backend.":
-    "オブジェクトを SILO バケットから Azure ストレージ バックエンドのリモート ストレージ層に移行する新しいオブジェクト ライフサイクル管理ルールを作成する手順を参照してください。",
-  "Transition from SILO to GCS": "SILO から GCS への移行",
+    "オブジェクトを IBASE SILO バケットから Azure ストレージ バックエンドのリモート ストレージ層に移行する新しいオブジェクト ライフサイクル管理ルールを作成する手順を参照してください。",
+  "Transition from SILO to GCS": "IBASE SILO から GCS への移行",
   "See the procedure to create a new object lifecycle management rule that transitions objects from a SILO bucket to a remote storage tier on the Google Cloud Storage backend.":
-    "オブジェクトを SILO バケットから Google Cloud Storage バックエンドのリモート ストレージ層に移行する新しいオブジェクト ライフサイクル管理ルールを作成する手順を参照してください。",
-  "Transition from SILO to S3": "SILO から S3 への移行",
+    "オブジェクトを IBASE SILO バケットから Google Cloud Storage バックエンドのリモート ストレージ層に移行する新しいオブジェクト ライフサイクル管理ルールを作成する手順を参照してください。",
+  "Transition from SILO to S3": "IBASE SILO から S3 への移行",
   "See the procedure to create a new object lifecycle management rule that transitions objects from a SILO bucket to a remote storage tier on the Amazon Web Services S3 storage backend or an S3-compatible service.":
-    "オブジェクトを SILO バケットからアマゾン ウェブ サービス S3 ストレージ バックエンドまたは S3 互換サービス上のリモート ストレージ層に移行する新しいオブジェクト ライフサイクル管理ルールを作成する手順を参照してください。",
-  "Transition to Remote SILO Deployment": "リモート SILO 導入への移行",
+    "オブジェクトを IBASE SILO バケットからアマゾン ウェブ サービス S3 ストレージ バックエンドまたは S3 互換サービス上のリモート ストレージ層に移行する新しいオブジェクト ライフサイクル管理ルールを作成する手順を参照してください。",
+  "Transition to Remote SILO Deployment": "リモート IBASE SILO 導入への移行",
   "See the procedure to create a new object lifecycle management rule that transitions objects from a bucket on a primary SILO deployment to a bucket on a remote SILO deployment. ":
-    "プライマリ SILO デプロイメント上のバケットからリモート SILO デプロイメント上のバケットにオブジェクトを移行する、新しいオブジェクト ライフサイクル管理ルールを作成する手順を参照してください。",
+    "プライマリ IBASE SILO デプロイメント上のバケットからリモート IBASE SILO デプロイメント上のバケットにオブジェクトを移行する、新しいオブジェクト ライフサイクル管理ルールを作成する手順を参照してください。",
   "Object Lifecycle Management": "オブジェクトのライフサイクル管理",
   "Use SILO Object Lifecycle Management to create rules for time or date based automatic transition or expiry of objects.":
-    "SILO オブジェクト ライフサイクル管理を使用して、時間または日付に基づいたオブジェクトの自動移行または有効期限のルールを作成します。",
+    "IBASE SILO オブジェクト ライフサイクル管理を使用して、時間または日付に基づいたオブジェクトの自動移行または有効期限のルールを作成します。",
   "MinIO Feature Overview: Object Lifecycle Management":
     "MinIO 機能の概要: オブジェクトのライフサイクル管理",
   "Learn about MinIO's object lifecycle management capabilities.":
@@ -247,16 +247,16 @@ const messages: Dictionary = {
     "このビデオでは、オブジェクトの有効期限切れとストレージの代替層への移行について説明します。",
   Tiers: "ストレージ階層",
   "See the procedure to create a new object lifecycle management rule that transitions objects from a SILO bucket to a remote storage tier on the Azure storage backend.":
-    "オブジェクトを SILO バケットから Azure ストレージ バックエンドのリモート ストレージ層に移行する新しいオブジェクト ライフサイクル管理ルールを作成する手順を参照してください。",
+    "オブジェクトを IBASE SILO バケットから Azure ストレージ バックエンドのリモート ストレージ層に移行する新しいオブジェクト ライフサイクル管理ルールを作成する手順を参照してください。",
   "Console Metrics Dashboard": "コンソールメトリクスダッシュボード",
   "The SILO Console provides a point-in-time metrics dashboard by default, and also supports displaying time-series and historical data by querying a Prometheus service configured to scrape data from the SILO deployment.":
-    "SILO コンソールは、デフォルトでポイントインタイムメトリクスダッシュボードを提供し、SILO デプロイメントからデータを収集するように構成された Prometheus サービスにクエリを実行することにより、時系列データと履歴データの表示もサポートします。",
+    "IBASE SILO コンソールは、デフォルトでポイントインタイムメトリクスダッシュボードを提供し、IBASE SILO デプロイメントからデータを収集するように構成された Prometheus サービスにクエリを実行することにより、時系列データと履歴データの表示もサポートします。",
   "Available Metrics": "利用可能な指標",
   "Learn about the different Prometheus metrics published by SILO server":
-    "SILO サーバーによって公開されるさまざまな Prometheus メトリクスについて学びます",
+    "IBASE SILO サーバーによって公開されるさまざまな Prometheus メトリクスについて学びます",
   "Metrics and Alerts": "メトリクスとアラート",
   "For historical metrics and analytics, SILO publishes cluster and node metrics using the Prometheus Data Model.":
-    "履歴メトリクスと分析については、SILO が Prometheus データ モデルを使用してクラスターとノードのメトリクスを公開します。",
+    "履歴メトリクスと分析については、IBASE SILO が Prometheus データ モデルを使用してクラスターとノードのメトリクスを公開します。",
   "Learn about the monitoring features available  in your MinIO Console.":
     "MinIO コンソールで利用できる監視機能について説明します。",
   "User Management": "ユーザー管理",
@@ -278,37 +278,37 @@ const messages: Dictionary = {
     "「ドライブ」セクションには、バケットの修復ステータスが表示されます。",
   "Erasure Coding": "イレイジャーコーディング",
   "SILO Erasure Coding is a data redundancy and availability feature that allows SILO deployments to automatically reconstruct objects on-the-fly despite the loss of multiple drives or nodes in the cluster.":
-    "SILO イレイジャー コーディングは、クラスター内の複数のドライブまたはノードが失われた場合でも、SILO 導入環境でオブジェクトをオンザフライで自動的に再構築できるようにするデータの冗長性および可用性機能です。",
+    "IBASE SILO イレイジャー コーディングは、クラスター内の複数のドライブまたはノードが失われた場合でも、IBASE SILO 導入環境でオブジェクトをオンザフライで自動的に再構築できるようにするデータの冗長性および可用性機能です。",
   "Site Healing": "サイトの修復",
   "Any SILO deployment in the site replication configuration can resynchronize damaged replica-eligible data from the peer with the most updated (“latest”) version of that data.":
-    "サイトレプリケーション構成内の任意の SILO デプロイメントは、破損したレプリケーション対象データを、最新バージョンを保持するピアから再同期できます。",
+    "サイトレプリケーション構成内の任意の IBASE SILO デプロイメントは、破損したレプリケーション対象データを、最新バージョンを保持するピアから再同期できます。",
   Healing: "修復",
   "SILO Automatically Heals Corrupt or Missing Data On-the-fly":
-    "SILO は破損または欠落したデータをオンザフライで自動修復します",
+    "IBASE SILO は破損または欠落したデータをオンザフライで自動修復します",
   "In this video, we will provide an overview of site-wide replication.":
     "このビデオでは、サイト全体のレプリケーションの概要を説明します。",
   Health: "稼働状態",
   "The health section provides an interface for running a health diagnostic for the SILO Deployment. The report is generated on the deployment and downloaded directly to your browser.":
-    "正常性セクションでは、SILO デプロイメントの正常性診断を実行するためのインターフェイスが提供されます。レポートは展開上で生成され、ブラウザに直接ダウンロードされます。",
+    "正常性セクションでは、IBASE SILO デプロイメントの正常性診断を実行するためのインターフェイスが提供されます。レポートは展開上で生成され、ブラウザに直接ダウンロードされます。",
   "IDP Docs": "IDP ドキュメント",
   "SILO supports multiple external identity managers through OpenID Connect-Compatible Active Directory / LDAP":
-    "SILO は、OpenID Connect 互換の Active Directory / LDAP を通じて複数の外部 ID マネージャーをサポートします",
-  "Built-in SILO IDP": "内蔵 SILO IDP",
+    "IBASE SILO は、OpenID Connect 互換の Active Directory / LDAP を通じて複数の外部 ID マネージャーをサポートします",
+  "Built-in SILO IDP": "内蔵 IBASE SILO IDP",
   "SILO includes a built-in IDentity Provider (IDP) that provides core identity management functionality.":
-    "SILO には、コア ID 管理機能を提供する組み込み IDentity Provider (IDP) が含まれています。",
+    "IBASE SILO には、コア ID 管理機能を提供する組み込み IDentity Provider (IDP) が含まれています。",
   "Active Directory / LDAP Access Management":
     "Active Directory / LDAP アクセス管理",
   "For identities managed by the external AD/LDAP provider, SILO uses the user’s Distinguished Name and attempts to map it against an existing policy.":
-    "外部の AD/LDAP プロバイダーによって管理される ID の場合、SILO はユーザーの識別名を使用し、それを既存のポリシーに対してマッピングしようとします。",
+    "外部の AD/LDAP プロバイダーによって管理される ID の場合、IBASE SILO はユーザーの識別名を使用し、それを既存のポリシーに対してマッピングしようとします。",
   "Keycloak configuration": "Keycloak 構成",
   "You can configure SILO to use Keycloak as an external IDentity Provider (IDP) for authentication of users via the OpenID Connect (OIDC) protocol.":
-    "OpenID Connect (OIDC) プロトコル経由でユーザーを認証するための外部 ID プロバイダー (IDP) として Keycloak を使用するように SILO を構成できます。",
+    "OpenID Connect (OIDC) プロトコル経由でユーザーを認証するための外部 ID プロバイダー (IDP) として Keycloak を使用するように IBASE SILO を構成できます。",
   "LDAP Configuration": "LDAP 構成",
   "SILO supports configuring a single Active Directory / LDAP Connect for external management of user identities.":
-    "SILO は、ユーザー ID を外部管理するために単一の Active Directory / LDAP 接続の構成をサポートします。",
+    "IBASE SILO は、ユーザー ID を外部管理するために単一の Active Directory / LDAP 接続の構成をサポートします。",
   "OIDC Configuration": "OIDC 構成",
   "SILO supports using an OpenID Connect (OIDC) compatible IDentity Provider (IDP) such as Okta, KeyCloak, Dex, Google, or Facebook for external management of user identities.":
-    "SILO は、ユーザー ID の外部管理のために、Okta、KeyCloak、Dex、Google、Facebook などの OpenID Connect (OIDC) 互換 ID プロバイダー (IDP) の使用をサポートします。",
+    "IBASE SILO は、ユーザー ID の外部管理のために、Okta、KeyCloak、Dex、Google、Facebook などの OpenID Connect (OIDC) 互換 ID プロバイダー (IDP) の使用をサポートします。",
   "KMS overview": "KMS 概要",
   "MinIO's cryptographic expert shares why MinIO built KES, what it is used for and how it fits into the MinIO architecture.":
     "MinIO の暗号専門家が、MinIO がなぜ KES を構築したのか、何に使用されるのか、MinIO アーキテクチャにどのように適合するのかを共有します。",
@@ -320,10 +320,10 @@ const messages: Dictionary = {
     "エラー ログはノードとログ タイプでフィルタリングしたり、ログ内の特定のテキストを検索したりできます。",
   "Audit Logs": "監査ログ",
   "You can configure an HTTP webhook endpoint to which SILO publishes audit logs using either environment variables or by setting runtime configuration settings.":
-    "環境変数またはランタイム構成設定を使用して、SILO が監査ログを発行する HTTP Webhook エンドポイントを構成できます。",
+    "環境変数またはランタイム構成設定を使用して、IBASE SILO が監査ログを発行する HTTP Webhook エンドポイントを構成できます。",
   "Object Lambda": "Object Lambda",
   "SILO’s Object Lambda enables developers to programmatically transform objects on demand.":
-    "SILO の Object Lambda を使用すると、開発者はオンデマンドでオブジェクトをプログラムで変換できます。",
+    "IBASE SILO の Object Lambda を使用すると、開発者はオンデマンドでオブジェクトをプログラムで変換できます。",
   "MinIO Event Notifications - Overview": "MinIO イベント通知 - 概要",
   "Use the Event framework to see what's going on in the system using Bucket, Object, Replication and ILM events.":
     "イベント フレームワークを使用して、バケット、オブジェクト、レプリケーション、および ILM イベントを使用してシステム内で何が起こっているかを確認します。",
@@ -341,7 +341,7 @@ const messages: Dictionary = {
     "このビデオでは、MinIO Python SDK を使用して通知を設定および管理する方法について詳しく説明します。",
   "Object Management": "オブジェクト管理",
   "Learn about Objects and how  SILO allows you to manage them":
-    "オブジェクトと、SILO でオブジェクトを管理する方法について学びます",
+    "オブジェクトと、IBASE SILO でオブジェクトを管理する方法について学びます",
   "Managing Objects with the Object Browser":
     "オブジェクト ブラウザを使用したオブジェクトの管理",
   "Learn how to use the Console Object Browser  to manage your Objects":
@@ -358,7 +358,7 @@ const messages: Dictionary = {
     "パフォーマンス セクションでは、展開のパフォーマンス テストを実行するためのインターフェイスが提供されます。",
   Profile: "プロファイル",
   "The profile section provides an interface for running system profiling of the deployment. The results can provide insight into the SILO server process running on a given node.":
-    "プロファイル セクションは、展開のシステム プロファイリングを実行するためのインターフェイスを提供します。結果から、特定のノードで実行されている SILO サーバー プロセスについての洞察が得られます。",
+    "プロファイル セクションは、展開のシステム プロファイリングを実行するためのインターフェイスを提供します。結果から、特定のノードで実行されている IBASE SILO サーバー プロセスについての洞察が得られます。",
   Inspect: "検査",
   "The inspect section provides an interface for capturing the erasure-coded metadata associated to an object or objects.":
     "検査セクションは、オブジェクトに関連付けられた消去符号化メタデータをキャプチャするためのインターフェイスを提供します。",
@@ -375,15 +375,15 @@ const messages: Dictionary = {
   "Access Managemnt": "アクセス管理",
   "Object Locking": "オブジェクトロック",
   "SILO Object Locking (“Object Retention”) enforces Write-Once Read-Many (WORM) immutability to protect versioned objects from deletion.":
-    "SILO オブジェクト ロック (「オブジェクト保持」) は、バージョン管理されたオブジェクトを削除から保護するために、Write-Once Read-Many (WORM) の不変性を強制します。",
+    "IBASE SILO オブジェクト ロック (「オブジェクト保持」) は、バージョン管理されたオブジェクトを削除から保護するために、Write-Once Read-Many (WORM) の不変性を強制します。",
   Encryption: "暗号化",
   "SILO Server-Side Encryption (SSE) protects objects as part of write operations, allowing clients to take advantage of server processing power to secure objects at the storage layer (encryption-at-rest).":
-    "SILO サーバー側暗号化 (SSE) は、書き込み操作の一部としてオブジェクトを保護し、クライアントがサーバーの処理能力を利用してストレージ層でオブジェクトを保護できるようにします (保存時の暗号化)。",
+    "IBASE SILO サーバー側暗号化 (SSE) は、書き込み操作の一部としてオブジェクトを保護し、クライアントがサーバーの処理能力を利用してストレージ層でオブジェクトを保護できるようにします (保存時の暗号化)。",
   "Learn how to use Console to manage Buckets":
     "コンソールを使用してバケットを管理する方法を学びます",
   "Bucket Replication": "バケットのレプリケーション",
   "SILO server-side bucket replication is an automatic bucket-level configuration that synchronizes objects between a source and destination bucket.":
-    "SILO サーバー側バケット レプリケーションは、ソース バケットと宛先バケット間でオブジェクトを同期するバケット レベルの自動構成です。",
+    "IBASE SILO サーバー側バケット レプリケーションは、ソース バケットと宛先バケット間でオブジェクトを同期するバケット レベルの自動構成です。",
   "This video gives an overview of how to set up and use object versioning as part of a data lifecycle management strategy.":
     "このビデオでは、データ ライフサイクル管理戦略の一環としてオブジェクトのバージョン管理を設定および使用する方法の概要を説明します。",
   "Versioning Lab": "バージョニングラボ",
@@ -410,13 +410,13 @@ const messages: Dictionary = {
     "サーバー側のコンソールの ID プロバイダー、TLS、およびセッション設定を構成します。",
   "Replication Internals": "レプリケーションの内部構造",
   "Learn details of the SILO replication process.":
-    "SILO レプリケーション プロセスの詳細をご覧ください。",
+    "IBASE SILO レプリケーション プロセスの詳細をご覧ください。",
   "One-way Bucket Replication": "一方向バケットレプリケーション",
   "Guidance on configuring one-way Bucket replication using SILO Console.":
-    "SILO コンソールを使用した一方向バケット レプリケーションの構成に関するガイダンス。",
+    "IBASE SILO コンソールを使用した一方向バケット レプリケーションの構成に関するガイダンス。",
   "Two-way Bucket Replication": "双方向バケットレプリケーション",
   "Guidance on configuring two-way (active-active) Bucket replication using SILO Console.":
-    "SILO コンソールを使用した双方向 (アクティブ/アクティブ) バケット レプリケーションの構成に関するガイダンス。",
+    "IBASE SILO コンソールを使用した双方向 (アクティブ/アクティブ) バケット レプリケーションの構成に関するガイダンス。",
 };
 
 export default messages;

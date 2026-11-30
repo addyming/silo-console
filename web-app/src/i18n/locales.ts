@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import type { Dictionary } from "./catalog";
+import { brandedEnglish } from "./brand";
 import zh_chrome from "./locales/zh/chrome";
 import zh_help from "./locales/zh/help";
 import zh_screens from "./locales/zh/screens";
@@ -78,7 +79,7 @@ export const languages = (Object.keys(LOCALES) as Lang[]).filter(isLanguage);
 // All dictionaries are statically imported and bundled by language: switching
 // needs no network request, loading state or retry. Precedence: chrome > screens > help.
 export const CATALOGS: Record<Lang, Dictionary> = {
-  en: {},
+  en: brandedEnglish,
   zh: { ...zh_help, ...zh_screens, ...zh_chrome },
   fr: { ...fr_help, ...fr_screens, ...fr_chrome },
   de: { ...de_help, ...de_screens, ...de_chrome },

@@ -16,7 +16,7 @@ const messages: Dictionary = {
   "Configure a destination, then add bucket notification rules to send S3 events to it.":
     "Настройте получателя, а затем добавьте правила уведомлений бакета для отправки туда событий S3.",
   "Event destinations": "Получатели событий",
-  "SILO version": "Версия SILO",
+  "SILO version": "Версия IBASE SILO",
   "Raw JSON": "Исходный JSON",
   "Recursive inspections can be expensive. Limit the bucket and path before starting.":
     "Рекурсивные проверки могут быть ресурсоёмкими. Перед запуском ограничьте бакет и путь.",
@@ -145,7 +145,7 @@ const messages: Dictionary = {
   "Reset policy {name} to its default definition?":
     "Сбросить политику {name} к определению по умолчанию?",
   "The built-in policy will be restored to the SILO default definition.":
-    "Встроенная политика будет восстановлена до определения SILO по умолчанию.",
+    "Встроенная политика будет восстановлена до определения IBASE SILO по умолчанию.",
   "Loading attachment information…": "Загрузка данных о привязке…",
   "This policy has changed or is no longer available. Refresh the list.":
     "Эта политика изменилась или больше не доступна. Обновите список.",
@@ -197,7 +197,7 @@ const messages: Dictionary = {
   "Required IAM actions": "Необходимые действия IAM",
   "Encryption is not configured": "Шифрование не настроено.",
   "Configure KES or KMS on the SILO server to manage encryption keys in Console.":
-    "Настройте KES или KMS на сервере SILO для управления ключами шифрования в консоли.",
+    "Настройте KES или KMS на сервере IBASE SILO для управления ключами шифрования в консоли.",
   "Local identity management is unavailable":
     "Локальное управление идентификацией недоступно.",
   "LDAP is enabled. Manage users and groups in your LDAP directory; connection settings are available on the LDAP configuration page.":
@@ -216,9 +216,9 @@ const messages: Dictionary = {
   "Advanced metrics need Prometheus":
     "Для расширенных метрик требуется Prometheus",
   "Configure Prometheus to collect SILO metrics, then set the URL for your deployment and restart the corresponding service.":
-    "Настройте Prometheus для сбора метрик SILO, затем установите URL для вашего развертывания и перезапустите соответствующую службу.",
+    "Настройте Prometheus для сбора метрик IBASE SILO, затем установите URL для вашего развертывания и перезапустите соответствующую службу.",
   "Standalone Console": "Автономная консоль",
-  "Console embedded in SILO": "Консоль, встроенная в SILO",
+  "Console embedded in SILO": "Консоль, встроенная в IBASE SILO",
   "Optional standalone settings": "Дополнительные настройки автономного режима",
   "Bearer token: ": "Bearer-токен: ",
   "Or basic authentication: ": "Или базовая аутентификация: ",
@@ -245,7 +245,7 @@ const messages: Dictionary = {
   "Replace ALIAS with your configured mcli alias.":
     "Замените ALIAS на настроенный вами псевдоним mcli.",
   "Loading…": "Загрузка…",
-  "SILO primitives": "Примитивы SILO",
+  "SILO primitives": "Примитивы IBASE SILO",
   "Shared building blocks for storage, identity and monitoring.":
     "Общие строительные блоки для хранения, идентификации и мониторинга.",
   "Healthy capacity": "Ёмкость в норме",
@@ -393,7 +393,7 @@ const messages: Dictionary = {
   "'namespace' reflects current bucket/object list and 'access' reflects a journal of object operations, defaults to 'namespace'":
     "'namespace' отражает текущий список бакетов/объектов, а 'access' — журнал операций с объектами (по умолчанию 'namespace')",
   "{compliance} lock protects Objects from write operations by all users, including the SILO root user.":
-    "Блокировка {compliance} защищает объекты от операций записи всех пользователей, включая пользователя root SILO.",
+    "Блокировка {compliance} защищает объекты от операций записи всех пользователей, включая пользователя root IBASE SILO.",
   "{count} days": {
     one: "{count} день",
     few: "{count} дня",
@@ -454,19 +454,19 @@ const messages: Dictionary = {
     "* Предупреждение: при публичном доступе любой сможет загружать, скачивать и удалять файлы в этом бакете *",
   "# Associated Access Keys": "# Связанные ключи доступа",
   "© 2026 Ruohang Feng / PGSTY and the SILO contributors.":
-    "© 2026 Руохан Фэн / PGSTY и участники SILO.",
+    "© 2026 Руохан Фэн / PGSTY и участники IBASE SILO.",
   "<Day>": "<Day>",
   "<Month>": "<Month>",
   "<Year>": "<Year>",
   "A bucket can only be deleted if it's empty.":
     "Удалить можно только пустой бакет.",
   "A group can have one attached IAM policy, where all users with membership in that group inherit that policy. Groups support more simplified management of user permissions on the SILO Tenant.":
-    "Группа может иметь одну прикрепленную политику IAM, при этом все пользователи, входящие в эту группу, наследуют эту политику. Группы поддерживают более упрощенное управление разрешениями пользователей в клиенте SILO.",
+    "Группа может иметь одну прикрепленную политику IAM, при этом все пользователи, входящие в эту группу, наследуют эту политику. Группы поддерживают более упрощенное управление разрешениями пользователей в клиенте IBASE SILO.",
   "A network error occurred.": "Произошла сетевая ошибка.",
   "A new {entity} has been created with the following details:":
     "Был создан новый {entity} со следующими деталями:",
   "A SILO user consists of a unique access key (username) and corresponding secret key (password). Clients must authenticate their identity by specifying both a valid access key (username) and the corresponding secret key (password) of an existing SILO user.":
-    "Пользователь SILO состоит из уникального ключа доступа (имени пользователя) и соответствующего секретного ключа (пароля). Клиенты должны аутентифицировать свою личность, указав действительный ключ доступа (имя пользователя) и соответствующий секретный ключ (пароль) существующего пользователя SILO.",
+    "Пользователь IBASE SILO состоит из уникального ключа доступа (имени пользователя) и соответствующего секретного ключа (пароля). Клиенты должны аутентифицировать свою личность, указав действительный ключ доступа (имя пользователя) и соответствующий секретный ключ (пароль) существующего пользователя IBASE SILO.",
   "A user can be a member of multiple groups.":
     "Пользователь может быть членом нескольких групп.",
   "About Site Replication": "О репликации сайтов",
@@ -482,7 +482,7 @@ const messages: Dictionary = {
   "Access Keys inherit the policies explicitly attached to the parent user, and the policies attached to each group in which the parent user has membership.":
     "Ключи доступа наследуют политики, явно назначенные родительскому пользователю, а также политики, прикрепленные к каждой группе, в которой состоит родительский пользователь.",
   "Access Keys support programmatic access by applications. You cannot use a Access Key to log into the SILO Console.":
-    "Ключи доступа поддерживают программный доступ приложений. Вы не можете использовать ключ доступа для входа в консоль SILO.",
+    "Ключи доступа поддерживают программный доступ приложений. Вы не можете использовать ключ доступа для входа в консоль IBASE SILO.",
   "Access Policy": "Политика доступа",
   "Access Policy:": "Политика доступа:",
   "Access Rule added successfully": "Правило доступа успешно добавлено.",
@@ -685,7 +685,7 @@ const messages: Dictionary = {
   "Changes to Bucket features such as": "Изменения функций бакета, таких как",
   "Choose or create a new path": "Выберите или создайте новый путь.",
   "Claim from which SILO will read the policy or role to use":
-    "Утверждение (claim), из которого SILO считывает используемую политику или роль",
+    "Утверждение (claim), из которого IBASE SILO считывает используемую политику или роль",
   "Claim Name": "Имя claim",
   "Claim Prefix": "Префикс claim",
   "Claim User Info": "Запрашивать данные UserInfo",
@@ -733,19 +733,19 @@ const messages: Dictionary = {
     "URL конфигурации поставщика удостоверений",
   "Config URL is required": "Требуется URL конфигурации",
   "Configuration cannot be disabled / enabled in this module as LDAP environment variables are set for this SILO instance.":
-    "Конфигурацию невозможно отключить/включить в этом модуле, поскольку для этого экземпляра SILO установлены переменные среды LDAP.",
+    "Конфигурацию невозможно отключить/включить в этом модуле, поскольку для этого экземпляра IBASE SILO установлены переменные среды LDAP.",
   "Configuration cannot be disabled / enabled in this module as OpenID environment variables are set for this SILO instance.":
-    "Конфигурацию невозможно отключить/включить в этом модуле, поскольку для этого экземпляра SILO установлены переменные среды OpenID.",
+    "Конфигурацию невозможно отключить/включить в этом модуле, поскольку для этого экземпляра IBASE SILO установлены переменные среды OpenID.",
   "Configuration cannot be edited in this module as LDAP environment variables are set for this SILO instance.":
-    "Конфигурацию нельзя редактировать в этом модуле, поскольку для этого экземпляра SILO установлены переменные среды LDAP.",
+    "Конфигурацию нельзя редактировать в этом модуле, поскольку для этого экземпляра IBASE SILO установлены переменные среды LDAP.",
   "Configuration cannot be edited in this module as OpenID environment variables are set for this SILO instance.":
-    "Конфигурацию нельзя редактировать в этом модуле, поскольку для этого экземпляра SILO установлены переменные среды OpenID.",
+    "Конфигурацию нельзя редактировать в этом модуле, поскольку для этого экземпляра IBASE SILO установлены переменные среды OpenID.",
   "Configuration saved successfully": "Конфигурация успешно сохранена.",
   "Configure a {remoteTier} to receive transitioned Objects":
     "Настройте {remoteTier} для получения переданных объектов.",
   "Configure Bucket": "Настроить бакет",
   "Configuring an external IDP enables Single-Sign On workflows, where applications authenticate against the external IDP before accessing SILO.":
-    "Настройка внешнего IDP позволяет использовать рабочие процессы единого входа, при которых приложения проверяют подлинность на внешнем IDP перед доступом к SILO.",
+    "Настройка внешнего IDP позволяет использовать рабочие процессы единого входа, при которых приложения проверяют подлинность на внешнем IDP перед доступом к IBASE SILO.",
   "Confirm Dialogs": "Диалоги подтверждения",
   "connected server": "подключенный сервер",
   "Connection String": "Строка подключения",
@@ -763,7 +763,7 @@ const messages: Dictionary = {
   "Create {idpType} configuration": "Создать конфигурацию {idpType}",
   "create a bucket": "создать бакет",
   "Create a new cryptographic key in the Key Management Service server connected to SILO.":
-    "Создайте новый криптографический ключ на сервере службы управления ключами, подключенном к SILO.",
+    "Создайте новый криптографический ключ на сервере службы управления ключами, подключенном к IBASE SILO.",
   "create a new path": "создать новый путь",
   "create a Policy": "создать политику",
   "Create access key": "Создать ключ доступа",
@@ -919,7 +919,7 @@ const messages: Dictionary = {
   "e.g. my-bucket/my-prefix/*": "напр., my-bucket/my-prefix/*",
   "e.g. us-west-rack-2": "напр., us-west-rack-2",
   "Each user can access only those resources and operations which are explicitly granted by the built-in role. SILO denies access to any other resource or action by default.":
-    "Каждый пользователь может получить доступ только к тем ресурсам и операциям, которые явно разрешены встроенной ролью. SILO по умолчанию запрещает доступ к любому другому ресурсу или действию.",
+    "Каждый пользователь может получить доступ только к тем ресурсам и операциям, которые явно разрешены встроенной ролью. IBASE SILO по умолчанию запрещает доступ к любому другому ресурсу или действию.",
   Edit: "Изменить",
   "edit a Policy": "изменить политику",
   "Edit Anonymous Access Rule for {target}":
@@ -1112,9 +1112,9 @@ const messages: Dictionary = {
   "Folder cannot have the same name as an existing file":
     "Имя папки не может совпадать с именем существующего файла.",
   "For each write operation to the bucket, SILO checks all configured replication rules for the bucket and applies the matching rule with highest configured priority.":
-    "При каждой операции записи в бакет SILO проверяет все настроенные правила репликации для бакета и применяет подходящее правило с наивысшим приоритетом.",
+    "При каждой операции записи в бакет IBASE SILO проверяет все настроенные правила репликации для бакета и применяет подходящее правило с наивысшим приоритетом.",
   'For each write operation to this "source" bucket, SILO checks all configured replication rules and applies the matching rule with highest configured priority.':
-    "При каждой операции записи в этот «исходный» бакет SILO проверяет все настроенные правила репликации и применяет подходящее правило с наивысшим приоритетом.",
+    "При каждой операции записи в этот «исходный» бакет IBASE SILO проверяет все настроенные правила репликации и применяет подходящее правило с наивысшим приоритетом.",
   "For per-object retention settings, defer to the documentation for the PUT operation used by your preferred SDK.":
     "Для настройки хранения каждого объекта обратитесь к документации по операции PUT, используемой предпочитаемым вами SDK.",
   "For SSE-S3 or SSE-KMS encryption via KMS, all sites must have access to a central KMS deployment server.":
@@ -1135,7 +1135,7 @@ const messages: Dictionary = {
   "Group Name": "Имя группы",
   "Group Status:": "Статус группы:",
   "Groups provide a simplified method for managing shared permissions among users with common access patterns and workloads. Client’s cannot authenticate to a SILO deployment using a group as an identity.":
-    "Группы предоставляют упрощенный метод управления общими разрешениями среди пользователей с общими шаблонами доступа и рабочими нагрузками. Клиенты не могут пройти аутентификацию в развертывании SILO, используя группу в качестве удостоверения.",
+    "Группы предоставляют упрощенный метод управления общими разрешениями среди пользователей с общими шаблонами доступа и рабочими нагрузками. Клиенты не могут пройти аутентификацию в развертывании IBASE SILO, используя группу в качестве удостоверения.",
   "Groups with this Policy associated":
     "Группы, с которыми связана эта Политика",
   "Guide to access policy structure":
@@ -1627,7 +1627,7 @@ const messages: Dictionary = {
   "Server Location": "Местоположение сервера",
   "server-side bucket replication": "репликация бакетов на стороне сервера",
   "Server, client and Console are all AGPLv3. SILO's documentation is CC BY 4.0 — {licensing}.":
-    "Сервер, клиент и консоль относятся к AGPLv3. Документация SILO — CC BY 4.0 — {licensing}.",
+    "Сервер, клиент и консоль относятся к AGPLv3. Документация IBASE SILO — CC BY 4.0 — {licensing}.",
   Service: "Сервис",
   "Service Accounts": "Сервисные аккаунты",
   Services: "Службы",
@@ -1659,7 +1659,7 @@ const messages: Dictionary = {
   "Set to 'on' to use streaming NATS server":
     "Установите 'on', чтобы использовать потоковый сервер NATS",
   "Setting a {quota} assigns a hard limit to a bucket beyond which SILO does not allow writes.":
-    "Установка {quota} задаёт жёсткий лимит для бакета, сверх которого SILO не разрешает запись.",
+    "Установка {quota} задаёт жёсткий лимит для бакета, сверх которого IBASE SILO не разрешает запись.",
   "Setting an {anonymous} policy allows clients to access the Bucket or prefix contents and perform actions consistent with the specified policy without authentication.":
     "Установка политики {anonymous} позволяет клиентам обращаться к содержимому бакета или префикса и выполнять разрешённые политикой действия без аутентификации.",
   Share: "Поделиться",
@@ -1677,55 +1677,55 @@ const messages: Dictionary = {
   "Show Rewind Data": "Показать данные ретроспективы",
   "Show/Hide": "Показать/Скрыть",
   "SILO {bucketNotifications} allow administrators to send notifications to supported external services on certain object or bucket events.":
-    "{bucketNotifications} в SILO позволяют администраторам отправлять уведомления во внешние службы при определённых событиях объектов или бакетов.",
+    "{bucketNotifications} в IBASE SILO позволяют администраторам отправлять уведомления во внешние службы при определённых событиях объектов или бакетов.",
   "SILO {objectLocking} enforces Write-Once Read-Many (WORM) immutability to protect versioned objects from deletion.":
-    "SILO {objectLocking} обеспечивает неизменяемость однократной записи и многократного чтения (WORM) для защиты объектов с версиями от удаления.",
+    "IBASE SILO {objectLocking} обеспечивает неизменяемость однократной записи и многократного чтения (WORM) для защиты объектов с версиями от удаления.",
   "SILO {serverSideReplication} is an automatic bucket-level configuration that synchronizes objects between a source and destination bucket.":
-    "{serverSideReplication} в SILO — это автоматическая конфигурация на уровне бакета, синхронизирующая объекты между исходным и целевым бакетами.",
+    "{serverSideReplication} в IBASE SILO — это автоматическая конфигурация на уровне бакета, синхронизирующая объекты между исходным и целевым бакетами.",
   "SILO bucket notifications allow administrators to send notifications to supported external services on certain object or bucket events. SILO supports bucket and object-level S3 events similar to the Amazon S3 Event Notifications.":
-    "Уведомления бакетов SILO позволяют администраторам отправлять уведомления во внешние службы при определённых событиях объектов или бакетов. SILO поддерживает события S3 на уровне бакетов и объектов аналогично уведомлениям о событиях Amazon S3.",
+    "Уведомления бакетов IBASE SILO позволяют администраторам отправлять уведомления во внешние службы при определённых событиях объектов или бакетов. IBASE SILO поддерживает события S3 на уровне бакетов и объектов аналогично уведомлениям о событиях Amazon S3.",
   "SILO derives its behavior and syntax from {s3Lifecycle} for compatibility in migrating workloads and lifecycle rules from S3 to SILO.":
-    "SILO получает свое поведение и синтаксис от {s3Lifecycle} для совместимости при переносе рабочих нагрузок и правил жизненного цикла с S3 на SILO.",
+    "IBASE SILO получает свое поведение и синтаксис от {s3Lifecycle} для совместимости при переносе рабочих нагрузок и правил жизненного цикла с S3 на IBASE SILO.",
   "SILO does not enable existing object replication by default. Objects created before replication was configured or while replication is disabled are not synchronized to the target deployment unless replication of existing objects is enabled.":
-    "SILO по умолчанию не включает репликацию существующих объектов. Объекты, созданные до настройки репликации или пока репликация отключена, не синхронизируются с целевым развертыванием, если не включена репликация существующих объектов.",
-  "SILO Health Info": "Состояние системы SILO",
+    "IBASE SILO по умолчанию не включает репликацию существующих объектов. Объекты, созданные до настройки репликации или пока репликация отключена, не синхронизируются с целевым развертыванием, если не включена репликация существующих объектов.",
+  "SILO Health Info": "Состояние системы IBASE SILO",
   "SILO Object Lifecycle Management allows creating rules for time or date based automatic transition or expiry of objects. For object transition, SILO automatically moves the object to a configured remote storage tier.":
-    "SILO Управление жизненным циклом объектов позволяет создавать правила для автоматического перехода или истечения срока действия объектов на основе времени или даты. Для перехода объекта SILO автоматически перемещает объект на настроенный уровень удаленного хранилища.",
+    "IBASE SILO Управление жизненным циклом объектов позволяет создавать правила для автоматического перехода или истечения срока действия объектов на основе времени или даты. Для перехода объекта IBASE SILO автоматически перемещает объект на настроенный уровень удаленного хранилища.",
   "SILO or other S3-compatible storage":
-    "SILO или другое S3-совместимое хранилище",
+    "IBASE SILO или другое S3-совместимое хранилище",
   "SILO PBAC is built for compatibility with AWS IAM policy syntax, structure, and behavior.":
-    "SILO PBAC создан для совместимости с синтаксисом, структурой и поведением политики AWS IAM.",
+    "IBASE SILO PBAC создан для совместимости с синтаксисом, структурой и поведением политики AWS IAM.",
   "SILO queries the configured Active Directory / LDAP server to verify the credentials specified by the application and optionally return a list of groups in which the user has membership. SILO supports two modes (Lookup-Bind Mode and Username-Bind Mode) for performing these queries":
-    "SILO запрашивает настроенный сервер Active Directory / LDAP для проверки учетных данных, указанных приложением, и, при необходимости, возвращает список групп, в которых состоит пользователь. SILO поддерживает два режима (режим поиска-привязки и режим привязки имени пользователя) для выполнения этих запросов.",
+    "IBASE SILO запрашивает настроенный сервер Active Directory / LDAP для проверки учетных данных, указанных приложением, и, при необходимости, возвращает список групп, в которых состоит пользователь. IBASE SILO поддерживает два режима (режим поиска-привязки и режим привязки имени пользователя) для выполнения этих запросов.",
   "SILO recommends using Lookup-Bind mode as the preferred method for verifying AD/LDAP credentials. Username-Bind mode is a legacy method retained for backwards compatibility only.":
-    "SILO рекомендует использовать режим Lookup-Bind в качестве предпочтительного метода проверки учетных данных AD/LDAP. Режим Username-Bind — это устаревший метод, сохраненный только для обратной совместимости.",
+    "IBASE SILO рекомендует использовать режим Lookup-Bind в качестве предпочтительного метода проверки учетных данных AD/LDAP. Режим Username-Bind — это устаревший метод, сохраненный только для обратной совместимости.",
   "SILO requires versioning to support replication.":
-    "SILO требует управления версиями для поддержки репликации.",
+    "IBASE SILO требует управления версиями для поддержки репликации.",
   "SILO supports automatically replicating existing objects in a bucket; this setting is enabled by default. Please note that objects created before replication was configured or while replication is disabled are not synchronized to the target deployment in case this setting is not enabled.":
-    "SILO поддерживает автоматическую репликацию существующих объектов в бакете; этот параметр включён по умолчанию. Обратите внимание, что объекты, созданные до настройки репликации или пока репликация была отключена, не синхронизируются с целевым развёртыванием, если этот параметр выключен.",
+    "IBASE SILO поддерживает автоматическую репликацию существующих объектов в бакете; этот параметр включён по умолчанию. Обратите внимание, что объекты, созданные до настройки репликации или пока репликация была отключена, не синхронизируются с целевым развёртыванием, если этот параметр выключен.",
   "SILO supports creating object transition lifecycle management rules, where SILO can automatically move an object to a remote storage “tier”.":
-    "SILO поддерживает создание правил управления жизненным циклом перехода объекта, где SILO может автоматически перемещать объект на «уровень» удаленного хранилища.",
+    "IBASE SILO поддерживает создание правил управления жизненным циклом перехода объекта, где IBASE SILO может автоматически перемещать объект на «уровень» удаленного хранилища.",
   "SILO supports enabling automatic {sseKms} and {sseS3} encryption of all objects written to a bucket using a specific External Key (EK) stored on the external KMS.":
-    "SILO поддерживает автоматическое шифрование {sseKms} и {sseS3} для всех объектов, записываемых в бакет, с использованием внешнего ключа (EK) во внешнем KMS.",
+    "IBASE SILO поддерживает автоматическое шифрование {sseKms} и {sseS3} для всех объектов, записываемых в бакет, с использованием внешнего ключа (EK) во внешнем KMS.",
   "SILO supports enabling replication of existing objects in a bucket.":
-    "SILO поддерживает репликацию существующих объектов в бакете.",
+    "IBASE SILO поддерживает репликацию существующих объектов в бакете.",
   "SILO supports keeping multiple {versions} of an object in a single bucket.":
-    "SILO поддерживает хранение нескольких {versions} объекта в одном бакете.",
+    "IBASE SILO поддерживает хранение нескольких {versions} объекта в одном бакете.",
   "SILO supports replicating delete operations, where SILO synchronizes deleting specific object versions and new delete markers. Delete operation replication uses the same replication process as all other replication operations.":
-    "SILO поддерживает репликацию операций удаления, где SILO синхронизирует удаление определенных версий объекта и новых маркеров удаления. Репликация операции удаления использует тот же процесс репликации, что и все другие операции репликации.",
+    "IBASE SILO поддерживает репликацию операций удаления, где IBASE SILO синхронизирует удаление определенных версий объекта и новых маркеров удаления. Репликация операции удаления использует тот же процесс репликации, что и все другие операции репликации.",
   "SILO supports server-side and client-side replication of objects between source and destination buckets.":
-    "SILO поддерживает репликацию объектов на стороне сервера и клиента между исходным и целевым бакетами.",
+    "IBASE SILO поддерживает репликацию объектов на стороне сервера и клиента между исходным и целевым бакетами.",
   "SILO supports setting both {bucketDefault} and per-object retention rules.":
-    "SILO поддерживает установку как {bucketDefault}, так и правил хранения для каждого объекта.",
+    "IBASE SILO поддерживает установку как {bucketDefault}, так и правил хранения для каждого объекта.",
   "SILO supports the following Tier types:":
-    "SILO поддерживает следующие типы уровней:",
+    "IBASE SILO поддерживает следующие типы уровней:",
   "SILO supports using an Active Directory or LDAP (AD/LDAP) service for external management of user identities. Configuring an external IDentity Provider (IDP) enables Single-Sign On (SSO) workflows, where applications authenticate against the external IDP before accessing SILO.":
-    "SILO поддерживает использование службы Active Directory или LDAP (AD/LDAP) для внешнего управления удостоверениями пользователей. Настройка внешнего поставщика удостоверений (IDP) позволяет использовать рабочие процессы единого входа (SSO), в которых приложения аутентифицируются по внешнему IDP перед доступом к SILO.",
+    "IBASE SILO поддерживает использование службы Active Directory или LDAP (AD/LDAP) для внешнего управления удостоверениями пользователей. Настройка внешнего поставщика удостоверений (IDP) позволяет использовать рабочие процессы единого входа (SSO), в которых приложения аутентифицируются по внешнему IDP перед доступом к IBASE SILO.",
   "SILO uses buckets to organize objects. A bucket is similar to a folder or directory in a filesystem, where each bucket can hold an arbitrary number of objects.":
-    "SILO использует бакеты для организации объектов. Бакет похож на папку или каталог в файловой системе, где каждый бакет может содержать произвольное количество объектов.",
+    "IBASE SILO использует бакеты для организации объектов. Бакет похож на папку или каталог в файловой системе, где каждый бакет может содержать произвольное количество объектов.",
   "SILO uses Policy-Based Access Control (PBAC) to define the authorized actions and resources to which an authenticated user has access. Each policy describes one or more actions and conditions that outline the permissions of a user or group of users.":
-    "SILO использует контроль доступа на основе политик (PBAC) для определения авторизованных действий и ресурсов, к которым имеет доступ аутентифицированный пользователь. Каждая политика описывает одно или несколько действий и условий, определяющих разрешения пользователя или группы пользователей.",
-  "SILO VERSION": "SILO VERSION",
+    "IBASE SILO использует контроль доступа на основе политик (PBAC) для определения авторизованных действий и ресурсов, к которым имеет доступ аутентифицированный пользователь. Каждая политика описывает одно или несколько действий и условий, определяющих разрешения пользователя или группы пользователей.",
+  "SILO VERSION": "IBASE SILO VERSION",
   "Site Name": "Имя сайта",
   "Site:": "Сайт:",
   Size: "Размер",
@@ -1856,7 +1856,7 @@ const messages: Dictionary = {
     "Эту конфигурацию нельзя удалить с помощью этого модуля, поскольку она была установлена с использованием переменных среды OpenID.",
   "this Console": "эта консоль",
   "This feature allows multiple independent SILO sites (or clusters) that are using the same external IDentity Provider (IDP) to be configured as replicas. In this situation the set of replica sites are referred to as peer sites or just sites.":
-    "Эта функция позволяет настроить несколько независимых площадок (или кластеров) SILO, использующих один и тот же внешний поставщик удостоверений (IDP), в качестве реплик. Такой набор площадок-реплик называется одноранговыми площадками или просто площадками.",
+    "Эта функция позволяет настроить несколько независимых площадок (или кластеров) IBASE SILO, использующих один и тот же внешний поставщик удостоверений (IDP), в качестве реплик. Такой набор площадок-реплик называется одноранговыми площадками или просто площадками.",
   "This feature is not available for a single-disk setup.":
     "Эта функция недоступна при установке с одним диском.",
   "This feature is not available.": "Эта функция недоступна.",
@@ -1886,7 +1886,7 @@ const messages: Dictionary = {
   "Tier Name": "Название уровня",
   "Tier Types": "Типы уровней хранения",
   "Tiers are used by the SILO Object Lifecycle Management which allows creating rules for time or date based automatic transition or expiry of objects. For object transition, SILO automatically moves the object to a configured remote storage tier.":
-    "Уровни хранения используются системой управления жизненным циклом объектов SILO, которая позволяет создавать правила для автоматического переноса или истечения срока действия объектов по времени или дате. При переносе объекта SILO автоматически перемещает его на настроенный удалённый уровень хранения.",
+    "Уровни хранения используются системой управления жизненным циклом объектов IBASE SILO, которая позволяет создавать правила для автоматического переноса или истечения срока действия объектов по времени или дате. При переносе объекта IBASE SILO автоматически перемещает его на настроенный удалённый уровень хранения.",
   "Time duration between scanner cycles, defaults to '1m'":
     "Интервал между циклами сканирования, по умолчанию '1m'",
   "Time to Response NS": "Время отклика (нс)",
@@ -2000,7 +2000,7 @@ const messages: Dictionary = {
   "view Policy details": "просмотреть детали политики",
   "View Replication Status for a:": "Просмотр состояния репликации для:",
   "view User details": "просмотреть данные пользователя",
-  "Visit the SILO website": "Посетите сайт SILO",
+  "Visit the SILO website": "Посетите сайт IBASE SILO",
   "Volume or Bucket Name": "Имя тома или бакета",
   "Volume/Bucket name cannot start with /":
     "Имя тома/бакета не может начинаться с /",
@@ -2076,11 +2076,11 @@ const messages: Dictionary = {
   "You need to select at least one group to assign":
     "Вам необходимо выбрать хотя бы одну группу для назначения.",
   "You require additional permissions in order to {name}. Please ask your SILO administrator to grant you {scopes} permission in order to {name}.":
-    "Недостаточно прав, чтобы {name}. Попросите администратора SILO предоставить вам разрешение {scopes}, чтобы {name}.",
+    "Недостаточно прав, чтобы {name}. Попросите администратора IBASE SILO предоставить вам разрешение {scopes}, чтобы {name}.",
   "You require additional permissions in order to {name}. Please ask your SILO administrator to grant you {scopes} permissions in order to {name}.":
-    "Недостаточно прав, чтобы {name}. Попросите администратора SILO предоставить вам разрешения {scopes}, чтобы {name}.",
+    "Недостаточно прав, чтобы {name}. Попросите администратора IBASE SILO предоставить вам разрешения {scopes}, чтобы {name}.",
   "You require additional permissions in order to create a new Tier. Please ask your SILO administrator to grant you {permission} permission in order to create a Tier.":
-    "Для создания нового уровня вам потребуются дополнительные разрешения. Попросите администратора SILO предоставить вам разрешение {permission} для создания уровня.",
+    "Для создания нового уровня вам потребуются дополнительные разрешения. Попросите администратора IBASE SILO предоставить вам разрешение {permission} для создания уровня.",
   "File is empty": "Файл пуст",
   "Invalid UTF-8 or binary content": "Недопустимый UTF-8 или двоичные данные",
   "Loading text preview…": "Загрузка предпросмотра текста…",
@@ -2197,7 +2197,7 @@ const messages: Dictionary = {
   "Refresh to try loading the configured sites again.":
     "Обновите, чтобы попытаться загрузить настроенные сайты еще раз.",
   "Connect independent SILO sites to replicate their data and identity configuration.":
-    "Подключайте независимые сайты SILO для репликации их данных и конфигурации удостоверений.",
+    "Подключайте независимые сайты IBASE SILO для репликации их данных и конфигурации удостоверений.",
   "Waiting for logs": "Ожидание логов",
   "Logs are not running": "Журналы не запускаются.",
   "New log entries will appear here as the server emits them.":

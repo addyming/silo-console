@@ -28,7 +28,7 @@ type SiloBrandProps = Omit<React.ImgHTMLAttributes<HTMLImageElement>, "src"> & {
 
 export const SiloBrand = ({
   variant = "wordmark",
-  alt = "SILO",
+  alt = "IBASE SILO",
   ...props
 }: SiloBrandProps) => (
   <img

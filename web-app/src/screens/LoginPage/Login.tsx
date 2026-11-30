@@ -149,7 +149,7 @@ const Login = () => {
               target="_blank"
               rel="noopener"
             >
-              SILO
+              IBASE SILO
             </a>
             <span className={"separator"}>|</span>
             <a href={localize(docsURL)} target="_blank" rel="noopener">

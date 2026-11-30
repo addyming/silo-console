@@ -144,11 +144,11 @@ const pt: Record<string, string> = {
   "Erasure coding, encryption, and replication power data lakes, AI/ML, and fast backup & recovery.":
     "Erasure coding, criptografia e replicação sustentam data lakes, IA/ML e backup e recuperação rápidos.",
   "MinIO® is a registered trademark of {minioInc}; SILO incorporates {minioSource}.":
-    "MinIO® é uma marca registrada da {minioInc}; o SILO incorpora {minioSource}.",
+    "MinIO® é uma marca registrada da {minioInc}; o IBASE SILO incorpora {minioSource}.",
   "MinIO source code": "o código-fonte do MinIO",
   "SILO is maintained by {pgsty}, without MinIO affiliation, endorsement, or sponsorship.":
-    "O SILO é mantido pela {pgsty}, sem afiliação, endosso ou patrocínio da MinIO.",
-  "SILO website": "Site do SILO",
+    "O IBASE SILO é mantido pela {pgsty}, sem afiliação, endosso ou patrocínio da MinIO.",
+  "SILO website": "Site do IBASE SILO",
   "Object Storage Console": "Console de armazenamento de objetos",
   "Use Credentials": "Usar credenciais",
   "Use STS": "Usar STS",
@@ -213,15 +213,15 @@ const pt: Record<string, string> = {
   Navigation: "Navegação",
   Video: "Vídeo",
   Blog: "Blog",
-  "SILO Blog": "Blog do SILO",
+  "SILO Blog": "Blog do IBASE SILO",
   "Read SILO release notes, security advisories, and project updates.":
-    "Leia notas de versão, avisos de segurança e novidades do projeto SILO.",
-  "Read this update on the SILO Blog.": "Leia esta novidade no Blog do SILO.",
+    "Leia notas de versão, avisos de segurança e novidades do projeto IBASE SILO.",
+  "Read this update on the SILO Blog.": "Leia esta novidade no Blog do IBASE SILO.",
   "SILO does not yet maintain a native video catalog. These links open upstream MinIO compatibility material.":
-    "O SILO ainda não mantém um catálogo próprio de vídeos. Estes links abrem material de compatibilidade do MinIO original.",
-  "Visit SILO Documentation": "Acessar a documentação do SILO",
+    "O IBASE SILO ainda não mantém um catálogo próprio de vídeos. Estes links abrem material de compatibilidade do MinIO original.",
+  "Visit SILO Documentation": "Acessar a documentação do IBASE SILO",
   "Visit MinIO Videos (upstream)": "Acessar vídeos do MinIO (original)",
-  "Visit SILO Blog": "Acessar o Blog do SILO",
+  "Visit SILO Blog": "Acessar o Blog do IBASE SILO",
   "Learn more": "Saiba mais",
   "Set by environment variable": "Definido por variável de ambiente",
   "Explore upstream videos about object storage, replication, and administration.":

@@ -212,7 +212,7 @@ const License = () => {
           >
             <SiloBrand
               variant="emblem"
-              alt="SILO emblem"
+              alt="IBASE SILO emblem"
               style={{ display: "block", width: "25%", maxWidth: 88 }}
             />
             <SiloBrand
@@ -239,7 +239,7 @@ const License = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    SILO
+                    IBASE SILO
                   </a>
                 ),
                 minio: (
@@ -489,7 +489,7 @@ const License = () => {
                         target="_blank"
                         rel="noopener noreferrer"
                       >
-                        SILO
+                        IBASE SILO
                       </a>
                     ),
                   },

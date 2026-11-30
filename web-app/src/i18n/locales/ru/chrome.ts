@@ -137,11 +137,11 @@ const messages: Dictionary = {
   "Erasure coding, encryption, and replication power data lakes, AI/ML, and fast backup & recovery.":
     "Коды коррекции ошибок, шифрование и репликация обеспечивают работу озёр данных, ИИ/МО, быстрого резервного копирования и восстановления.",
   "MinIO® is a registered trademark of {minioInc}; SILO incorporates {minioSource}.":
-    "MinIO® является зарегистрированной торговой маркой {minioInc}; SILO включает в себя {minioSource}.",
+    "MinIO® является зарегистрированной торговой маркой {minioInc}; IBASE SILO включает в себя {minioSource}.",
   "MinIO source code": "исходный код MinIO",
   "SILO is maintained by {pgsty}, without MinIO affiliation, endorsement, or sponsorship.":
-    "SILO поддерживается {pgsty} и не связан с MinIO, не одобрен и не спонсируется им.",
-  "SILO website": "сайт SILO",
+    "IBASE SILO поддерживается {pgsty} и не связан с MinIO, не одобрен и не спонсируется им.",
+  "SILO website": "Сайт IBASE SILO",
   "Object Storage Console": "Консоль объектного хранилища",
   "Use Credentials": "Использовать учётные данные",
   "Use STS": "Использовать STS",
@@ -205,15 +205,15 @@ const messages: Dictionary = {
   Navigation: "Навигация",
   Video: "Видео",
   Blog: "Блог",
-  "SILO Blog": "Блог SILO",
+  "SILO Blog": "Блог IBASE SILO",
   "Read SILO release notes, security advisories, and project updates.":
-    "Читайте примечания к выпускам, сводки безопасности и обновления проекта SILO.",
-  "Read this update on the SILO Blog.": "Прочтите это обновление в блоге SILO.",
+    "Читайте примечания к выпускам IBASE SILO, сводки безопасности и обновления проекта.",
+  "Read this update on the SILO Blog.": "Прочтите это обновление в блоге IBASE SILO.",
   "SILO does not yet maintain a native video catalog. These links open upstream MinIO compatibility material.":
-    "В SILO пока нет собственного видеокаталога. Эти ссылки ведут на материалы по совместимости из проекта MinIO.",
-  "Visit SILO Documentation": "Открыть документацию SILO",
+    "В IBASE SILO пока нет собственного видеокаталога. Эти ссылки ведут на материалы по совместимости из проекта MinIO.",
+  "Visit SILO Documentation": "Открыть документацию IBASE SILO",
   "Visit MinIO Videos (upstream)": "Открыть видео MinIO (upstream)",
-  "Visit SILO Blog": "Открыть блог SILO",
+  "Visit SILO Blog": "Открыть блог IBASE SILO",
   "Learn more": "Подробнее",
   "Set by environment variable": "Задано переменной окружения",
   "Explore upstream videos about object storage, replication, and administration.":

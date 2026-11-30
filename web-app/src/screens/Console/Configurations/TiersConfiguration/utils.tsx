@@ -32,7 +32,7 @@ export const azureServiceName = "azure";
 export const tierTypes = [
   {
     serviceName: minioServiceName,
-    targetTitle: "SILO",
+    targetTitle: "IBASE SILO",
     logo: (
       <SiloBrand
         variant="emblem"

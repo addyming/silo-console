@@ -134,11 +134,11 @@ const messages: Dictionary = {
   "Erasure coding, encryption, and replication power data lakes, AI/ML, and fast backup & recovery.":
     "يدعم ترميز المحو والتشفير والنسخ المتماثل بحيرات البيانات والذكاء الاصطناعي والتعلّم الآلي والنسخ الاحتياطي والاستعادة السريعة.",
   "MinIO® is a registered trademark of {minioInc}; SILO incorporates {minioSource}.":
-    "MinIO® علامة تجارية مسجلة لشركة {minioInc}؛ ويتضمن SILO ‏{minioSource}.",
+    "MinIO® علامة تجارية مسجلة لشركة {minioInc}؛ ويتضمن IBASE SILO ‏{minioSource}.",
   "MinIO source code": "الشفرة المصدرية لـ MinIO",
   "SILO is maintained by {pgsty}, without MinIO affiliation, endorsement, or sponsorship.":
-    "تتولى {pgsty} صيانة SILO دون ارتباط بشركة MinIO أو تأييد أو رعاية منها.",
-  "SILO website": "موقع SILO",
+    "تتولى {pgsty} صيانة IBASE SILO دون ارتباط بشركة MinIO أو تأييد أو رعاية منها.",
+  "SILO website": "موقع IBASE SILO",
   "Object Storage Console": "وحدة تحكم التخزين الكائني",
   "Use Credentials": "استخدام بيانات الاعتماد",
   "Use STS": "استخدام STS",
@@ -202,15 +202,15 @@ const messages: Dictionary = {
   Navigation: "التنقل",
   Video: "فيديو",
   Blog: "المدونة",
-  "SILO Blog": "مدونة SILO",
+  "SILO Blog": "مدونة IBASE SILO",
   "Read SILO release notes, security advisories, and project updates.":
-    "اطّلع على ملاحظات إصدار SILO والتنبيهات الأمنية وتحديثات المشروع.",
-  "Read this update on the SILO Blog.": "اقرأ هذا التحديث على مدونة SILO.",
+    "اطّلع على ملاحظات إصدار IBASE SILO والتنبيهات الأمنية وتحديثات المشروع.",
+  "Read this update on the SILO Blog.": "اقرأ هذا التحديث على مدونة IBASE SILO.",
   "SILO does not yet maintain a native video catalog. These links open upstream MinIO compatibility material.":
-    "لا يوفّر SILO بعدُ فهرس فيديوهات خاصًا به. تفتح هذه الروابط مواد التوافق الأصلية من MinIO.",
-  "Visit SILO Documentation": "زيارة وثائق SILO",
+    "لا يوفّر IBASE SILO بعدُ فهرس فيديوهات خاصًا به. تفتح هذه الروابط مواد التوافق الأصلية من MinIO.",
+  "Visit SILO Documentation": "زيارة وثائق IBASE SILO",
   "Visit MinIO Videos (upstream)": "زيارة فيديوهات MinIO الأصلية",
-  "Visit SILO Blog": "زيارة مدونة SILO",
+  "Visit SILO Blog": "زيارة مدونة IBASE SILO",
   "Learn more": "معرفة المزيد",
   "Set by environment variable": "يتم ضبطه حسب متغير البيئة",
   "Explore upstream videos about object storage, replication, and administration.":

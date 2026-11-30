@@ -135,11 +135,11 @@ const messages: Dictionary = {
   "Erasure coding, encryption, and replication power data lakes, AI/ML, and fast backup & recovery.":
     "Silme kodlaması, şifreleme ve çoğaltma; veri göllerine, AI/ML iş yüklerine ve hızlı yedekleme ile kurtarmaya güç verir.",
   "MinIO® is a registered trademark of {minioInc}; SILO incorporates {minioSource}.":
-    "MinIO®, {minioInc} şirketinin tescilli ticari markasıdır; SILO, {minioSource}'nu içerir.",
+    "MinIO®, {minioInc} şirketinin tescilli ticari markasıdır; IBASE SILO, {minioSource}'nu içerir.",
   "MinIO source code": "MinIO kaynak kodu",
   "SILO is maintained by {pgsty}, without MinIO affiliation, endorsement, or sponsorship.":
-    "SILO, MinIO bağlantısı, onayı veya sponsorluğu olmadan {pgsty} tarafından sürdürülmektedir.",
-  "SILO website": "SILO web sitesi",
+    "IBASE SILO, MinIO bağlantısı, onayı veya sponsorluğu olmadan {pgsty} tarafından sürdürülmektedir.",
+  "SILO website": "IBASE SILO web sitesi",
   "Object Storage Console": "Nesne Depolama Konsolu",
   "Use Credentials": "Kimlik Bilgilerini Kullan",
   "Use STS": "STS Kullan",
@@ -203,16 +203,16 @@ const messages: Dictionary = {
   Navigation: "Navigasyon",
   Video: "Video",
   Blog: "Blog",
-  "SILO Blog": "SILO Blogu",
+  "SILO Blog": "IBASE SILO Blogu",
   "Read SILO release notes, security advisories, and project updates.":
-    "SILO sürüm notlarını, güvenlik önerilerini ve proje güncellemelerini okuyun.",
-  "Read this update on the SILO Blog.": "Bu güncellemeyi SILO Blog'da okuyun.",
+    "IBASE SILO sürüm notlarını, güvenlik önerilerini ve proje güncellemelerini okuyun.",
+  "Read this update on the SILO Blog.": "Bu güncellemeyi IBASE SILO Blog'da okuyun.",
   "SILO does not yet maintain a native video catalog. These links open upstream MinIO compatibility material.":
-    "SILO henüz yerel bir video kataloğuna sahip değil. Bu bağlantılar yukarı yönlü MinIO uyumluluk materyalini açar.",
-  "Visit SILO Documentation": "SILO Belgelerini ziyaret edin",
+    "IBASE SILO henüz yerel bir video kataloğuna sahip değil. Bu bağlantılar yukarı yönlü MinIO uyumluluk materyalini açar.",
+  "Visit SILO Documentation": "IBASE SILO Belgelerini ziyaret edin",
   "Visit MinIO Videos (upstream)":
     "MinIO Videolarını ziyaret edin (yukarı akış)",
-  "Visit SILO Blog": "SILO Blogunu ziyaret edin",
+  "Visit SILO Blog": "IBASE SILO Blogunu ziyaret edin",
   "Learn more": "Daha fazlasını öğrenin",
   "Set by environment variable": "Ortam değişkenine göre ayarlanır",
   "Explore upstream videos about object storage, replication, and administration.":

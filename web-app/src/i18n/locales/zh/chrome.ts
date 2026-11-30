@@ -135,11 +135,11 @@ const zh: Record<string, string> = {
   "Erasure coding, encryption, and replication power data lakes, AI/ML, and fast backup & recovery.":
     "内建纠删码、加密与复制能力，为数据湖、AI / ML 以及快速备份恢复提供支撑。",
   "MinIO® is a registered trademark of {minioInc}; SILO incorporates {minioSource}.":
-    "MinIO® 是 {minioInc} 的注册商标；SILO 包含 {minioSource}。",
+    "MinIO® 是 {minioInc} 的注册商标；IBASE SILO 包含 {minioSource}。",
   "MinIO source code": "MinIO 源代码",
   "SILO is maintained by {pgsty}, without MinIO affiliation, endorsement, or sponsorship.":
-    "SILO 由 {pgsty} 维护，与 MinIO 无任何隶属、背书或赞助关系。",
-  "SILO website": "SILO 官网",
+    "IBASE SILO 由 {pgsty} 维护，与 MinIO 无任何隶属、背书或赞助关系。",
+  "SILO website": "IBASE SILO 官网",
   "Object Storage Console": "对象存储控制台",
 
   // ---- Login page: form, footer, errors ----------------------------------
@@ -213,15 +213,15 @@ const zh: Record<string, string> = {
   // ---- Help menu chrome ---------------------------------------------------
   Video: "视频",
   Blog: "博客",
-  "SILO Blog": "SILO 博客",
+  "SILO Blog": "IBASE SILO 博客",
   "Read SILO release notes, security advisories, and project updates.":
-    "阅读 SILO 的版本发布说明、安全公告与项目动态。",
-  "Read this update on the SILO Blog.": "在 SILO 博客阅读这篇更新。",
+    "阅读 IBASE SILO 的版本发布说明、安全公告与项目动态。",
+  "Read this update on the SILO Blog.": "在 IBASE SILO 博客阅读这篇更新。",
   "SILO does not yet maintain a native video catalog. These links open upstream MinIO compatibility material.":
-    "SILO 尚未维护自有的视频目录，以下链接指向上游 MinIO 的兼容性资料。",
-  "Visit SILO Documentation": "访问 SILO 文档",
+    "IBASE SILO 尚未维护自有的视频目录，以下链接指向上游 MinIO 的兼容性资料。",
+  "Visit SILO Documentation": "访问 IBASE SILO 文档",
   "Visit MinIO Videos (upstream)": "访问 MinIO 视频（上游）",
-  "Visit SILO Blog": "访问 SILO 博客",
+  "Visit SILO Blog": "访问 IBASE SILO 博客",
   "Learn more": "了解更多",
   "Set by environment variable": "由环境变量设置",
   "Explore upstream videos about object storage, replication, and administration.":

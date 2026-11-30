@@ -262,7 +262,7 @@ const AddTierConfiguration = () => {
         break;
       case "minio":
         setEndpoint("");
-        setTitleSelection("SILO");
+        setTitleSelection("IBASE SILO");
     }
   }, [type]);
 

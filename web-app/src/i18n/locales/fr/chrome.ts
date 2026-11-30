@@ -141,11 +141,11 @@ const messages: Dictionary = {
   "Erasure coding, encryption, and replication power data lakes, AI/ML, and fast backup & recovery.":
     "Le codage d’effacement, le chiffrement et la réplication prennent en charge les lacs de données, l’IA/ML et la sauvegarde et restauration rapides.",
   "MinIO® is a registered trademark of {minioInc}; SILO incorporates {minioSource}.":
-    "MinIO® est une marque déposée de {minioInc} ; SILO intègre {minioSource}.",
+    "MinIO® est une marque déposée de {minioInc} ; IBASE SILO intègre {minioSource}.",
   "MinIO source code": "le code source de MinIO",
   "SILO is maintained by {pgsty}, without MinIO affiliation, endorsement, or sponsorship.":
-    "SILO est maintenu par {pgsty}, sans affiliation, approbation ni parrainage de MinIO.",
-  "SILO website": "Site web SILO",
+    "IBASE SILO est maintenu par {pgsty}, sans affiliation, approbation ni parrainage de MinIO.",
+  "SILO website": "Site web IBASE SILO",
   "Object Storage Console": "Console de stockage objet",
   "Use Credentials": "Utiliser les identifiants",
   "Use STS": "Utiliser STS",
@@ -209,16 +209,16 @@ const messages: Dictionary = {
   Navigation: "Navigation",
   Video: "Vidéo",
   Blog: "Blog",
-  "SILO Blog": "Blog SILO",
+  "SILO Blog": "Blog IBASE SILO",
   "Read SILO release notes, security advisories, and project updates.":
-    "Lisez les notes de version SILO, les avis de sécurité et les mises à jour du projet.",
+    "Lisez les notes de version IBASE SILO, les avis de sécurité et les mises à jour du projet.",
   "Read this update on the SILO Blog.":
-    "Lisez cette mise à jour sur le blog SILO.",
+    "Lisez cette mise à jour sur le blog IBASE SILO.",
   "SILO does not yet maintain a native video catalog. These links open upstream MinIO compatibility material.":
-    "SILO ne maintient pas encore son propre catalogue vidéo. Ces liens ouvrent des ressources de compatibilité du projet MinIO d’origine.",
-  "Visit SILO Documentation": "Consulter la documentation SILO",
+    "IBASE SILO ne maintient pas encore son propre catalogue vidéo. Ces liens ouvrent des ressources de compatibilité du projet MinIO d’origine.",
+  "Visit SILO Documentation": "Consulter la documentation IBASE SILO",
   "Visit MinIO Videos (upstream)": "Voir les vidéos MinIO (origine)",
-  "Visit SILO Blog": "Consulter le blog SILO",
+  "Visit SILO Blog": "Consulter le blog IBASE SILO",
   "Learn more": "En savoir plus",
   "Set by environment variable": "Défini par variable d'environnement",
   "Explore upstream videos about object storage, replication, and administration.":
